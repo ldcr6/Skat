@@ -6,8 +6,12 @@ from pathlib import Path
 import re
 import shlex
 
+import pytest
+
 ROOT = Path(__file__).resolve().parents[2]
 DOCS_ROOT = ROOT / "site" / "src" / "content" / "docs"
+
+_docs_available = DOCS_ROOT.is_dir()
 
 
 def _docs_text() -> str:
@@ -45,6 +49,7 @@ def _skat_commands() -> list[str]:
     return commands
 
 
+@pytest.mark.skipif(not _docs_available, reason="docs site not checked out")
 def test_internal_docs_links_point_to_existing_pages() -> None:
     ids = _doc_ids()
     missing: list[tuple[str, str]] = []
@@ -59,6 +64,7 @@ def test_internal_docs_links_point_to_existing_pages() -> None:
     assert missing == []
 
 
+@pytest.mark.skipif(not _docs_available, reason="docs site not checked out")
 def test_documented_skat_subcommands_exist() -> None:
     top_level = {
         "bot",
@@ -90,6 +96,7 @@ def test_documented_skat_subcommands_exist() -> None:
             assert tokens[2] in provider_subcommands, command
 
 
+@pytest.mark.skipif(not _docs_available, reason="docs site not checked out")
 def test_deep_research_examples_include_required_config() -> None:
     examples = [
         command for command in _skat_commands() if "skat run deep_research" in command
@@ -102,6 +109,7 @@ def test_deep_research_examples_include_required_config() -> None:
         assert has_json_config or has_pair_config, command
 
 
+@pytest.mark.skipif(not _docs_available, reason="docs site not checked out")
 def test_docs_do_not_advertise_removed_cli_forms() -> None:
     text = _docs_text()
 
