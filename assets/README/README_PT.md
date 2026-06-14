@@ -1,14 +1,14 @@
 <div align="center">
 
-<img src="../../assets/logo.png" alt="Skat" width="140" style="border-radius: 15px;">
+<img src="../../assets/banner.png" alt="Skat" height="56">
 
 # Skat: tutoria personalizada nativa para agentes
 
 
 <p align="center">
   <a href="../../README.md"><img alt="English" height="40" src="https://img.shields.io/badge/English-CDCFD4"></a>&nbsp;
-  <a href="README_CN.md"><img alt="简体中文" height="40" src="https://img.shields.io/badge/简体中文-CDCFD4"></a>&nbsp;
-  <a href="README_JA.md"><img alt="日本語" height="40" src="https://img.shields.io/badge/日本語-CDCFD4"></a>&nbsp;
+  <a href="README_CN.md"><img alt="简体中�? height="40" src="https://img.shields.io/badge/简体中�?CDCFD4"></a>&nbsp;
+  <a href="README_JA.md"><img alt="日本�? height="40" src="https://img.shields.io/badge/日本�?CDCFD4"></a>&nbsp;
   <a href="README_ES.md"><img alt="Español" height="40" src="https://img.shields.io/badge/Español-CDCFD4"></a>&nbsp;
   <a href="README_FR.md"><img alt="Français" height="40" src="https://img.shields.io/badge/Français-CDCFD4"></a>&nbsp;
   <a href="README_AR.md"><img alt="Arabic" height="40" src="https://img.shields.io/badge/Arabic-CDCFD4"></a>&nbsp;
@@ -36,7 +36,7 @@
 
 > 🤝 **Aceitamos todo tipo de contribuição!** Veja o [Guia de contribuição](../../CONTRIBUTING.md) para estratégia de branches, padrões de código e como começar.
 >
-> 🗺️ **O roteiro** é mantido aberto em [`ldcr6/Skat#498`](https://github.com/ldcr6/Skat/issues/498) — comente lá para votar em itens ou propor novos.
+> 🗺�?**O roteiro** é mantido aberto em [`ldcr6/Skat#498`](https://github.com/ldcr6/Skat/issues/498) �?comente lá para votar em itens ou propor novos.
 
 ### 📦 Lançamentos
 
@@ -90,27 +90,27 @@
 
 
 <a id="key-features"></a>
-## ✨ Principais recursos
+## �?Principais recursos
 
 **Superfícies de trabalho**
 
-- Chat — Chat, Solve, Quiz, Research e Visualize compartilham uma única sessão, base de conhecimento e histórico de citações, para que você possa escalar no meio da conversa sem perder o contexto.
-- Co-Writer — workspace Markdown em visão dividida onde qualquer seleção pode ser reescrita, expandida ou encurtada, opcionalmente ancorada em sua KB ou na web. Os rascunhos vão direto para notebooks.
-- Book Engine — um pipeline multiagente compila seus materiais em "living books" interativos com 13 tipos de bloco: quizzes, flash cards, linhas do tempo, grafos de conceitos, um visualizador GeoGebra embutido, animações e mais. As páginas levam impressão digital da KB, então o drift é detectável.
+- Chat �?Chat, Solve, Quiz, Research e Visualize compartilham uma única sessão, base de conhecimento e histórico de citações, para que você possa escalar no meio da conversa sem perder o contexto.
+- Co-Writer �?workspace Markdown em visão dividida onde qualquer seleção pode ser reescrita, expandida ou encurtada, opcionalmente ancorada em sua KB ou na web. Os rascunhos vão direto para notebooks.
+- Book Engine �?um pipeline multiagente compila seus materiais em "living books" interativos com 13 tipos de bloco: quizzes, flash cards, linhas do tempo, grafos de conceitos, um visualizador GeoGebra embutido, animações e mais. As páginas levam impressão digital da KB, então o drift é detectável.
 
 **Sua biblioteca**
 
-- Knowledge Bases — coleções versionadas prontas para RAG, ponta a ponta sobre LlamaIndex. Cada (re)indexação é rastreada, comparável e reversível.
-- Space — uma biblioteca pessoal de revisão que reúne histórico de chat, notebooks, banco de questões e Skills criados pelo usuário (`SKILL.md`) que trocam a persona do Skat.
-- Memory de três camadas — traces L1 somente-append, fatos L2 curados por superfície com citações, e síntese L3 entre superfícies. Um workbench inspecionável e um Memory Graph deixam você auditar *por que* o Skat sabe o que sabe.
+- Knowledge Bases �?coleções versionadas prontas para RAG, ponta a ponta sobre LlamaIndex. Cada (re)indexação é rastreada, comparável e reversível.
+- Space �?uma biblioteca pessoal de revisão que reúne histórico de chat, notebooks, banco de questões e Skills criados pelo usuário (`SKILL.md`) que trocam a persona do Skat.
+- Memory de três camadas �?traces L1 somente-append, fatos L2 curados por superfície com citações, e síntese L3 entre superfícies. Um workbench inspecionável e um Memory Graph deixam você auditar *por que* o Skat sabe o que sabe.
 
 **Extensibilidade e controle**
 
-- Ferramentas componíveis — RAG, busca web, execução de código, raciocínio, brainstorming, busca de papers, análise GeoGebra e auxiliares de chat (`ask_user`, `web_fetch`, `write_note`, `list_notebook`, `github_query`). Servidores MCP plugam ao lado das nativas.
-- TutorBots pessoais — tutores autônomos e persistentes, cada um com seu próprio workspace, Soul, Skills e canais (Telegram, Discord, Slack, Matrix, Zulip, …). Construídos sobre [nanobot](https://github.com/ldcr6/nanobot).
-- Settings unificado — um workbench único de rascunho / Apply para aparência, modelos, embeddings, busca, capacidades, Memory, servidores MCP e ferramentas, com rastreio compartilhado de custo por chamada.
-- CLI nativo para agentes — toda capacidade, KB, sessão e TutorBot está a um comando; saída rica para humanos, JSON estruturado para agentes. Entregue o [`SKILL.md`](../../SKILL.md) a qualquer LLM que use ferramentas e ele poderá operar o Skat sozinho.
-- Autenticação opcional — desligada por padrão; opt-in para implantações multiusuário com bcrypt + JWT, painel de admin e um sidecar opcional PocketBase / OAuth.
+- Ferramentas componíveis �?RAG, busca web, execução de código, raciocínio, brainstorming, busca de papers, análise GeoGebra e auxiliares de chat (`ask_user`, `web_fetch`, `write_note`, `list_notebook`, `github_query`). Servidores MCP plugam ao lado das nativas.
+- TutorBots pessoais �?tutores autônomos e persistentes, cada um com seu próprio workspace, Soul, Skills e canais (Telegram, Discord, Slack, Matrix, Zulip, �?. Construídos sobre [nanobot](https://github.com/ldcr6/nanobot).
+- Settings unificado �?um workbench único de rascunho / Apply para aparência, modelos, embeddings, busca, capacidades, Memory, servidores MCP e ferramentas, com rastreio compartilhado de custo por chamada.
+- CLI nativo para agentes �?toda capacidade, KB, sessão e TutorBot está a um comando; saída rica para humanos, JSON estruturado para agentes. Entregue o [`SKILL.md`](../../SKILL.md) a qualquer LLM que use ferramentas e ele poderá operar o Skat sozinho.
+- Autenticação opcional �?desligada por padrão; opt-in para implantações multiusuário com bcrypt + JWT, painel de admin e um sidecar opcional PocketBase / OAuth.
 
 ---
 
@@ -126,9 +126,9 @@ O Skat agora tem quatro caminhos paralelos de instalação. Todos usam o mesmo l
 - `integrations.json` guarda sidecars opcionais como PocketBase.
 - O `.env` na raiz do projeto deixou de ser usado como arquivo de configuração da aplicação.
 
-Para o app local completo, a ordem recomendada é **escolher um workspace → instalar → `skat init` → `skat start`**. `skat start` pode preencher arquivos padrão ausentes como rede de segurança, mas o primeiro setup normal deve passar por `skat init` para que portas e configurações de modelo fiquem explícitas antes do app Web iniciar.
+Para o app local completo, a ordem recomendada é **escolher um workspace �?instalar �?`skat init` �?`skat start`**. `skat start` pode preencher arquivos padrão ausentes como rede de segurança, mas o primeiro setup normal deve passar por `skat init` para que portas e configurações de modelo fiquem explícitas antes do app Web iniciar.
 
-### Opção 1 — Instalar o Skat
+### Opção 1 �?Instalar o Skat
 
 Use isto quando quiser o app Web local completo e a CLI sem clonar o repositório.
 
@@ -162,9 +162,9 @@ Notas:
 
 - `skat start` inicia o backend FastAPI e o frontend Next.js empacotado juntos.
 - O app Web empacotado não exige `git clone` nem `npm install`, mas ainda precisa de um runtime Node.js 20+ local para executar o servidor standalone Next.js embutido.
-- Se você deliberadamente pular `skat init` para um teste rápido, o app inicia com portas padrão seguras e configurações de modelo vazias; configure os modelos depois em **Settings → Models**.
+- Se você deliberadamente pular `skat init` para um teste rápido, o app inicia com portas padrão seguras e configurações de modelo vazias; configure os modelos depois em **Settings �?Models**.
 
-### Opção 2 — Instalar a partir do código-fonte
+### Opção 2 �?Instalar a partir do código-fonte
 
 Use isto quando estiver desenvolvendo o Skat ou quiser rodar diretamente de um checkout.
 Use Python 3.11+ e Node.js 22 LTS para a maior similaridade com CI e Docker.
@@ -246,12 +246,12 @@ pip install -e ".[matrix-e2e]"      # Matrix E2EE; requer libolm
 pip install -e ".[math-animator]"   # addon Manim; requer LaTeX/ffmpeg/libs do sistema
 ```
 
-### Opção 3 — Docker
+### Opção 3 �?Docker
 
 Use isto quando quiser o app Web completo em um único contêiner. As imagens são publicadas no GitHub Container Registry:
 
-- `ghcr.io/ldcr6/skat:latest` — release estável
-- `ghcr.io/ldcr6/skat:pre` — pre-release, quando disponível
+- `ghcr.io/ldcr6/skat:latest` �?release estável
+- `ghcr.io/ldcr6/skat:pre` �?pre-release, quando disponível
 
 ```bash
 docker pull ghcr.io/ldcr6/skat:latest
@@ -272,7 +272,7 @@ Para usar portas de host diferentes, mude o lado esquerdo dos mapeamentos `-p`. 
 
 Dentro de um contêiner Docker, `localhost` se refere ao próprio contêiner, não à sua máquina host. Se você executa Ollama, LM Studio, llama.cpp, vLLM ou outro serviço de modelo no host, use uma destas abordagens.
 
-Opção A — gateway de host, recomendado para execuções normais de Docker:
+Opção A �?gateway de host, recomendado para execuções normais de Docker:
 
 ```bash
 docker run --rm --name skat \
@@ -283,7 +283,7 @@ docker run --rm --name skat \
   ghcr.io/ldcr6/skat:latest
 ```
 
-Depois em **Skat Settings → Models**, defina a URL base do provedor como `host.docker.internal`:
+Depois em **Skat Settings �?Models**, defina a URL base do provedor como `host.docker.internal`:
 
 - Endpoint LLM Ollama: `http://host.docker.internal:11434/v1`
 - Endpoint de embedding Ollama: `http://host.docker.internal:11434/api/embed`
@@ -292,7 +292,7 @@ Depois em **Skat Settings → Models**, defina a URL base do provedor como `host
 
 No Docker Desktop para macOS/Windows, `host.docker.internal` normalmente está disponível mesmo sem `--add-host`. No Linux, a flag `--add-host=host.docker.internal:host-gateway` é a forma portável de criar esse hostname em versões modernas do Docker Engine.
 
-Opção B — rede do host, somente Linux:
+Opção B �?rede do host, somente Linux:
 
 ```bash
 docker run --network=host \
@@ -318,7 +318,7 @@ contêiner em background nomeado acima, execute `docker stop skat`. Antes de ini
 com o mesmo nome, remova o parado com `docker rm skat`; o
 volume `skat-data` mantém suas configurações e workspace.
 
-### Opção 4 — Somente CLI
+### Opção 4 �?Somente CLI
 
 Use isto quando não precisar da UI Web. O pacote somente-CLI é instalado
 a partir de um checkout local em vez do PyPI.
@@ -387,7 +387,7 @@ A página de Settings na Web é o editor recomendado, mas os arquivos são JSON/
 | `data/user/settings/main.yaml` | Padrões de comportamento de runtime e injeção de caminhos |
 | `data/user/settings/agents.yaml` | Configurações de temperatura e tokens de capability/tool |
 
-O setup mínimo de modelo pode ser feito no navegador: abra **Settings → Models**, adicione um perfil LLM, defina URL base / chave de API / nome do modelo e salve. Adicione um perfil de embedding apenas se planejar usar recursos de Knowledge Base / RAG.
+O setup mínimo de modelo pode ser feito no navegador: abra **Settings �?Models**, adicione um perfil LLM, defina URL base / chave de API / nome do modelo e salve. Adicione um perfil de embedding apenas se planejar usar recursos de Knowledge Base / RAG.
 
 <a id="explore-skat"></a>
 ## 📖 Explorar o Skat
@@ -396,29 +396,29 @@ O setup mínimo de modelo pode ser feito no navegador: abra **Settings → Model
 <img src="../../assets/figs/skat-architecture.png" alt="Skat Architecture" width="800">
 </div>
 
-O refactor v1.4.0-beta reorganiza o Skat em torno de **cinco superfícies centrais** — Chat, Co-Writer, Book, Knowledge, Space — mais uma **Memory de três camadas** que está por baixo de todas elas e um workbench unificado de **Settings** que expõe todos os controles. As Capabilities (Solve / Quiz / Research / Visualize) e as tools (RAG, web, code, reason, brainstorm, paper search, `ask_user`, `web_fetch`, `write_note`, `list_notebook`, `github_query`) se compõem livremente em cima.
+O refactor v1.4.0-beta reorganiza o Skat em torno de **cinco superfícies centrais** �?Chat, Co-Writer, Book, Knowledge, Space �?mais uma **Memory de três camadas** que está por baixo de todas elas e um workbench unificado de **Settings** que expõe todos os controles. As Capabilities (Solve / Quiz / Research / Visualize) e as tools (RAG, web, code, reason, brainstorm, paper search, `ask_user`, `web_fetch`, `write_note`, `list_notebook`, `github_query`) se compõem livremente em cima.
 
-### 💬 Chat — Workspace inteligente unificado
+### 💬 Chat �?Workspace inteligente unificado
 
 <div align="center">
 <img src="../../assets/figs/dt-chat.png" alt="Chat Workspace" width="800">
 </div>
 
-Um thread, cinco modos, qualquer ferramenta. O seletor de capability fica no composer; a mesma sessão, base de conhecimento, anexos e referências viajam com você entre os modos — passe de uma pergunta casual para resolução multiagente, para um quiz, para um relatório de pesquisa completo, sem perder contexto.
+Um thread, cinco modos, qualquer ferramenta. O seletor de capability fica no composer; a mesma sessão, base de conhecimento, anexos e referências viajam com você entre os modos �?passe de uma pergunta casual para resolução multiagente, para um quiz, para um relatório de pesquisa completo, sem perder contexto.
 
 | Modo | O que faz | Construído sobre |
 |:---|:---|:---|
 | **Chat** | Conversa flexível com qualquer tool; escolha entre RAG, busca web, execução de código, raciocínio profundo, brainstorming, busca de papers, análise GeoGebra. | RAG baseado em LlamaIndex + registro de tools |
-| **Solve** | Plano multietapa → investigar → resolver → verificar, com citações de fontes precisas. | Motor agentic (`deep_solve`) |
+| **Solve** | Plano multietapa �?investigar �?resolver �?verificar, com citações de fontes precisas. | Motor agentic (`deep_solve`) |
 | **Quiz** | Geração de questões auto-validada ancorada em sua KB; gera um composer de chat de follow-up por questão. | Motor agentic (`deep_question`) |
 | **Research** | Decompõe um tópico em subtópicos, despacha agentes paralelos por RAG / web / arXiv e produz um relatório citado com revisões iterativas em modo append. | `pipeline.py` reconstruído (~45% menor, citações + relato iterativo preservados) |
-| **Visualize** | Gera diagramas SVG, gráficos Chart.js, grafos Mermaid, páginas HTML interativas, **ou** vídeos / storyboards Manim — o analisador escolhe o `render_type` certo. | Pipeline Visualize (Animator fundido) |
+| **Visualize** | Gera diagramas SVG, gráficos Chart.js, grafos Mermaid, páginas HTML interativas, **ou** vídeos / storyboards Manim �?o analisador escolhe o `render_type` certo. | Pipeline Visualize (Animator fundido) |
 
-**Novas chat tools** lançadas com o refactor: `ask_user` (faz uma pergunta de esclarecimento estruturada no meio do turno), `web_fetch` (puxa uma URL específica para o contexto), `write_note` / `list_notebook` (salva e lista registros de notebook a partir da superfície de chat) e `github_query` (consultas de issue / PR / repo). As tools permanecem **desacopladas dos workflows** — todo modo permite optar por habilitar ou desabilitar tools por turno.
+**Novas chat tools** lançadas com o refactor: `ask_user` (faz uma pergunta de esclarecimento estruturada no meio do turno), `web_fetch` (puxa uma URL específica para o contexto), `write_note` / `list_notebook` (salva e lista registros de notebook a partir da superfície de chat) e `github_query` (consultas de issue / PR / repo). As tools permanecem **desacopladas dos workflows** �?todo modo permite optar por habilitar ou desabilitar tools por turno.
 
 Uma sessão também carrega um **inventário cumulativo de fontes** entre turnos, então citações de hits RAG / web anteriores permanecem reutilizáveis depois na mesma conversa.
 
-### ✍️ Co-Writer — Workspace multidocumento de escrita com IA
+### ✍️ Co-Writer �?Workspace multidocumento de escrita com IA
 
 <div align="center">
 <img src="../../assets/figs/dt-cowriter.png" alt="Co-Writer" width="800">
@@ -426,21 +426,21 @@ Uma sessão também carrega um **inventário cumulativo de fontes** entre turnos
 
 Co-Writer é um workbench Markdown em visão dividida (editor raw à esquerda, preview ao vivo à direita) para notas, relatórios, tutoriais e rascunhos assistidos por IA. Cada documento vive em seu próprio workspace com autosave, Markdown baixável e **Save to Notebook** em um clique.
 
-Selecione qualquer texto e escolha **Rewrite**, **Expand** ou **Shorten** — toda ação roda como uma edição de agente rastreada que pode opcionalmente puxar de uma base de conhecimento ou da web. Co-Writer renderiza Markdown / CommonMark / GFM padrão (tabelas, código, matemática, fluxogramas, diagramas de sequência), suporta um escape via tags HTML (`<sub>`, `<sup>`, `<abbr>`, `<mark>`) e traz um template inicial ajustado para docs de produto e notas de aprendizado do Skat.
+Selecione qualquer texto e escolha **Rewrite**, **Expand** ou **Shorten** �?toda ação roda como uma edição de agente rastreada que pode opcionalmente puxar de uma base de conhecimento ou da web. Co-Writer renderiza Markdown / CommonMark / GFM padrão (tabelas, código, matemática, fluxogramas, diagramas de sequência), suporta um escape via tags HTML (`<sub>`, `<sup>`, `<abbr>`, `<mark>`) e traz um template inicial ajustado para docs de produto e notas de aprendizado do Skat.
 
-### 📖 Book Engine — "Living books" interativos
+### 📖 Book Engine �?"Living books" interativos
 
 <div align="center">
 <img src="../../assets/figs/dt-book.png" alt="Book Engine" width="800">
 </div>
 
-Dê um tópico ao Skat, aponte-o para sua base de conhecimento, e ele produz um livro estruturado e interativo — não uma exportação estática, mas um documento vivo que você pode ler, sobre o qual pode se autoquestionar e que pode discutir em contexto.
+Dê um tópico ao Skat, aponte-o para sua base de conhecimento, e ele produz um livro estruturado e interativo �?não uma exportação estática, mas um documento vivo que você pode ler, sobre o qual pode se autoquestionar e que pode discutir em contexto.
 
-Por trás dos panos, um pipeline multiagente lida com o trabalho pesado: propor um esboço, recuperar fontes relevantes da sua KB, sintetizar uma árvore de capítulos, planejar cada página e compilar cada bloco. Você fica no controle — revise a proposta, reordene capítulos e converse ao lado de qualquer página.
+Por trás dos panos, um pipeline multiagente lida com o trabalho pesado: propor um esboço, recuperar fontes relevantes da sua KB, sintetizar uma árvore de capítulos, planejar cada página e compilar cada bloco. Você fica no controle �?revise a proposta, reordene capítulos e converse ao lado de qualquer página.
 
-As páginas são montadas a partir de 13 tipos de bloco — texto, callout, quiz, flash cards, código, figura, deep dive, animação, demo interativa (agora incluindo um **GeoGebra viewer**), linha do tempo, grafo de conceitos, seção e nota do usuário — cada um renderizado com seu próprio componente interativo. As páginas de livro são impressas digitalmente contra sua KB de origem; `skat book health` reporta drift e `skat book refresh-fingerprints` limpa páginas obsoletas quando as fontes mudam.
+As páginas são montadas a partir de 13 tipos de bloco �?texto, callout, quiz, flash cards, código, figura, deep dive, animação, demo interativa (agora incluindo um **GeoGebra viewer**), linha do tempo, grafo de conceitos, seção e nota do usuário �?cada um renderizado com seu próprio componente interativo. As páginas de livro são impressas digitalmente contra sua KB de origem; `skat book health` reporta drift e `skat book refresh-fingerprints` limpa páginas obsoletas quando as fontes mudam.
 
-### 📚 Knowledge Bases — Bibliotecas de documentos prontas para RAG
+### 📚 Knowledge Bases �?Bibliotecas de documentos prontas para RAG
 
 <div align="center">
 <img src="../../assets/figs/dt-kb.png" alt="Knowledge Bases" width="800">
@@ -448,14 +448,14 @@ As páginas são montadas a partir de 13 tipos de bloco — texto, callout, quiz
 
 Um workspace dedicado às coleções de documentos que alimentam o RAG. Cada Knowledge Base tem quatro abas:
 
-- **Files** — Navegue pelas fontes carregadas, pré-visualize PDFs inline e veja tamanho / status por arquivo.
-- **Add documents** — Solte PDFs, arquivos Office (DOCX / XLSX / PPTX), Markdown, texto puro e uma ampla gama de tipos de arquivos de código / dados. Os documentos são roteados pelo extrator apropriado automaticamente.
-- **Index versions** — Cada (re)indexação é uma versão rastreada. Reverta para um índice anterior, compare modelos de embedding ou inspecione estatísticas de chunking sem perder o build anterior.
-- **Settings** — Escolha provedor / modelo de embedding, parâmetros de chunking e reranker para a KB. Os defaults são herdados dos seus perfis globais de LLM e embedding.
+- **Files** �?Navegue pelas fontes carregadas, pré-visualize PDFs inline e veja tamanho / status por arquivo.
+- **Add documents** �?Solte PDFs, arquivos Office (DOCX / XLSX / PPTX), Markdown, texto puro e uma ampla gama de tipos de arquivos de código / dados. Os documentos são roteados pelo extrator apropriado automaticamente.
+- **Index versions** �?Cada (re)indexação é uma versão rastreada. Reverta para um índice anterior, compare modelos de embedding ou inspecione estatísticas de chunking sem perder o build anterior.
+- **Settings** �?Escolha provedor / modelo de embedding, parâmetros de chunking e reranker para a KB. Os defaults são herdados dos seus perfis globais de LLM e embedding.
 
 A indexação é construída ponta a ponta sobre **LlamaIndex** (o split anterior em dual-pipeline foi consolidado no refactor v1.4), com reindexação tolerante a retry, detecção de incompatibilidade de embedding e tratamento resiliente de vetores persistidos corrompidos.
 
-### 🌐 Space — Sua biblioteca pessoal de aprendizado
+### 🌐 Space �?Sua biblioteca pessoal de aprendizado
 
 <div align="center">
 <img src="../../assets/figs/dt-space.png" alt="Space" width="800">
@@ -463,12 +463,12 @@ A indexação é construída ponta a ponta sobre **LlamaIndex** (o split anterio
 
 Space é a contraparte de **leitura / revisão** das superfícies ativas. Onde Chat / Co-Writer / Book é onde você *produz*, Space é onde tudo que você produz vive, pesquisável e replayable.
 
-- **Chat History** — Cada conversa em cada modo, com renomeação de título, exclusão e retomada; exclusão de turnos individuais é suportada em todos os pontos de entrada.
-- **Notebooks** — Salve saídas de Chat, Research e Co-Writer em notebooks categorizados e coloridos; cada registro liga de volta à sessão e superfície de origem.
-- **Question Bank** — Cada questão de quiz auto-gerada, marcável como favorita e endereçável via @-mention no chat para raciocinar sobre desempenho passado.
-- **Skills** — Arquivos `SKILL.md` criados pelo usuário que definem personas de ensino (nome, descrição, gatilhos, corpo). Quando ativo, um Skill é injetado no system prompt do chat — transformando o Skat em um tutor Socrático, um assistente de pesquisa ou qualquer papel que você projetar.
+- **Chat History** �?Cada conversa em cada modo, com renomeação de título, exclusão e retomada; exclusão de turnos individuais é suportada em todos os pontos de entrada.
+- **Notebooks** �?Salve saídas de Chat, Research e Co-Writer em notebooks categorizados e coloridos; cada registro liga de volta à sessão e superfície de origem.
+- **Question Bank** �?Cada questão de quiz auto-gerada, marcável como favorita e endereçável via @-mention no chat para raciocinar sobre desempenho passado.
+- **Skills** �?Arquivos `SKILL.md` criados pelo usuário que definem personas de ensino (nome, descrição, gatilhos, corpo). Quando ativo, um Skill é injetado no system prompt do chat �?transformando o Skat em um tutor Socrático, um assistente de pesquisa ou qualquer papel que você projetar.
 
-### 🧠 Memory — Arquitetura de três camadas
+### 🧠 Memory �?Arquitetura de três camadas
 
 <div align="center">
 <img src="../../assets/figs/dt-memory.png" alt="Memory Workbench" width="800">
@@ -482,15 +482,15 @@ A Memory do Skat agora é um **pipeline de três camadas** com um workbench insp
 | **L2 · Resumos por superfície** (CURATED) | Fatos específicos por superfície extraídos pelo consolidator. Cada fato carrega citações em rodapé de volta para os traces L1. Suporta execuções por documento de **Update / Audit / Dedup**. | `L2/<surface>.md` |
 | **L3 · Conhecimento entre superfícies** (SYNTHESIS) | Síntese entre superfícies: seu `profile`, linha do tempo `recent`, `scope` de conhecimento e `preferences`. Afirmações hedged, cada uma sustentada por evidência L2. | `L3/<recent\|profile\|scope\|preferences>.md` |
 
-Sete superfícies alimentam o pipeline: **chat, notebook, quiz, kb, book, tutorbot, cowriter**. O consolidator é orientado por LLM e roda de forma assíncrona (`POST /memory/runs/start`) — você pode dispará-lo a partir do workbench, observar L1 → L2 → L3 se propagar e editar qualquer camada manualmente.
+Sete superfícies alimentam o pipeline: **chat, notebook, quiz, kb, book, tutorbot, cowriter**. O consolidator é orientado por LLM e roda de forma assíncrona (`POST /memory/runs/start`) �?você pode dispará-lo a partir do workbench, observar L1 �?L2 �?L3 se propagar e editar qualquer camada manualmente.
 
 <div align="center">
 <img src="../../assets/figs/dt-memgraph.png" alt="Memory Graph" width="800">
 </div>
 
-O **Memory Graph** (`/memory/graph`) renderiza as três camadas ao mesmo tempo: a síntese L3 no centro, os fatos L2 no anel do meio, os traces L1 do lado de fora, agrupados por superfície. Passe o cursor sobre qualquer nó para um preview inline; clique para travar o destaque e rastrear as referências L3 → L2 → L1 para dentro, para que você possa auditar *por que* o Skat "sabe" algo sobre você.
+O **Memory Graph** (`/memory/graph`) renderiza as três camadas ao mesmo tempo: a síntese L3 no centro, os fatos L2 no anel do meio, os traces L1 do lado de fora, agrupados por superfície. Passe o cursor sobre qualquer nó para um preview inline; clique para travar o destaque e rastrear as referências L3 �?L2 �?L1 para dentro, para que você possa auditar *por que* o Skat "sabe" algo sobre você.
 
-### ⚙️ Settings — Centro de controle unificado
+### ⚙️ Settings �?Centro de controle unificado
 
 <div align="center">
 <img src="../../assets/figs/dt-settings.png" alt="Settings" width="800">
@@ -498,38 +498,38 @@ O **Memory Graph** (`/memory/graph`) renderiza as três camadas ao mesmo tempo: 
 
 A superfície de Settings foi unificada na v1.4 e dividida por preocupação, com um modelo de rascunho / **Apply** para que mudanças sejam atômicas e possam ser revertidas antes de salvar:
 
-- **Appearance** — Idioma e tema da UI (Cream, Snow, Dark, Glass).
-- **Status** — Sonda de saúde ao vivo entre os backends de LLM, embedding, busca e armazenamento.
-- **LLM**, **Embedding**, **Search** — Catálogo de provedores, URLs base, chaves de API e seleção do modelo ativo. Os modelos ativos são escolhidos a partir do catálogo, então toda superfície fica em sincronia.
-- **Capabilities** — Ajustes por capability (chunking, orçamento de LLM, políticas de dedup e referência, máximo de iterações) para Chat, Solve, Quiz, Research, Visualize e Co-Writer. Suportado por um envelope unificado `emit_capability_result` e um `UsageTracker` compartilhado que expõe custo por chamada.
-- **Memory** — Alterne execuções do consolidator, configure cadência e orçamento e salte para o workbench de Memory.
-- **MCP servers** — Registre servidores externos Model Context Protocol; suas tools são expostas ao lado das tools nativas.
-- **Tools** — Inspecione cada tool nativa, seus parâmetros, status (habilitada / em breve) e copy de status i18n.
+- **Appearance** �?Idioma e tema da UI (Cream, Snow, Dark, Glass).
+- **Status** �?Sonda de saúde ao vivo entre os backends de LLM, embedding, busca e armazenamento.
+- **LLM**, **Embedding**, **Search** �?Catálogo de provedores, URLs base, chaves de API e seleção do modelo ativo. Os modelos ativos são escolhidos a partir do catálogo, então toda superfície fica em sincronia.
+- **Capabilities** �?Ajustes por capability (chunking, orçamento de LLM, políticas de dedup e referência, máximo de iterações) para Chat, Solve, Quiz, Research, Visualize e Co-Writer. Suportado por um envelope unificado `emit_capability_result` e um `UsageTracker` compartilhado que expõe custo por chamada.
+- **Memory** �?Alterne execuções do consolidator, configure cadência e orçamento e salte para o workbench de Memory.
+- **MCP servers** �?Registre servidores externos Model Context Protocol; suas tools são expostas ao lado das tools nativas.
+- **Tools** �?Inspecione cada tool nativa, seus parâmetros, status (habilitada / em breve) e copy de status i18n.
 
 Um launcher "Tour" guia novos usuários pela página, e toda capability traz um canônico `capabilities/prompts/{en,zh}/<name>.yaml` para que as mensagens de status fiquem consistentes em inglês e em 中文.
 
 ---
 
 <a id="tutorbot"></a>
-### 🦞 TutorBot — Tutores de IA persistentes e autônomos
+### 🦞 TutorBot �?Tutores de IA persistentes e autônomos
 
 <div align="center">
 <img src="../../assets/figs/tutorbot-architecture.png" alt="TutorBot Architecture" width="800">
 </div>
 
-TutorBot não é um chatbot — é um **agente persistente e multi-instância** construído sobre [nanobot](https://github.com/ldcr6/nanobot). Cada TutorBot roda seu próprio agent loop com workspace, memória e personalidade independentes. Crie um tutor de matemática Socrático, um paciente coach de escrita e um assessor de pesquisa rigoroso — todos rodando simultaneamente, cada um evoluindo com você.
+TutorBot não é um chatbot �?é um **agente persistente e multi-instância** construído sobre [nanobot](https://github.com/ldcr6/nanobot). Cada TutorBot roda seu próprio agent loop com workspace, memória e personalidade independentes. Crie um tutor de matemática Socrático, um paciente coach de escrita e um assessor de pesquisa rigoroso �?todos rodando simultaneamente, cada um evoluindo com você.
 
 <div align="center">
 <img src="../../assets/figs/dt-tutorbot.png" alt="TutorBot Agents" width="800">
 </div>
 
-- **Soul Templates** — Defina a personalidade, o tom e a filosofia pedagógica do seu tutor por meio de arquivos Soul editáveis. Escolha entre arquétipos nativos (Socrático, encorajador, rigoroso) ou crie o seu — o Soul molda cada resposta.
-- **Workspace independente** — Cada bot tem seu próprio diretório com memória, sessões, Skills e configuração separadas — totalmente isolados, ainda assim capazes de acessar a camada compartilhada de conhecimento do Skat.
-- **Heartbeat proativo** — Bots não apenas respondem — eles iniciam. O sistema Heartbeat nativo viabiliza check-ins recorrentes de estudo, lembretes de revisão e tarefas agendadas. Seu tutor aparece mesmo quando você não.
-- **Acesso completo a tools** — Todo bot alcança o toolkit completo do Skat: recuperação RAG, execução de código, busca web, busca acadêmica de papers, raciocínio profundo e brainstorming.
-- **Aprendizado de Skills** — Ensine ao seu bot novas habilidades adicionando arquivos de skill ao seu workspace. À medida que suas necessidades evoluem, evolui também a capacidade do seu tutor.
-- **Presença multicanal** — Conecte bots a Telegram, Discord, Slack, Feishu, WeChat Work, DingTalk, Matrix, QQ, WhatsApp, e-mail e mais. Seu tutor te encontra onde você está.
-- **Equipe e sub-agentes** — Lance sub-agentes em background ou orquestre equipes multiagente dentro de um único bot para tarefas complexas e de longa duração.
+- **Soul Templates** �?Defina a personalidade, o tom e a filosofia pedagógica do seu tutor por meio de arquivos Soul editáveis. Escolha entre arquétipos nativos (Socrático, encorajador, rigoroso) ou crie o seu �?o Soul molda cada resposta.
+- **Workspace independente** �?Cada bot tem seu próprio diretório com memória, sessões, Skills e configuração separadas �?totalmente isolados, ainda assim capazes de acessar a camada compartilhada de conhecimento do Skat.
+- **Heartbeat proativo** �?Bots não apenas respondem �?eles iniciam. O sistema Heartbeat nativo viabiliza check-ins recorrentes de estudo, lembretes de revisão e tarefas agendadas. Seu tutor aparece mesmo quando você não.
+- **Acesso completo a tools** �?Todo bot alcança o toolkit completo do Skat: recuperação RAG, execução de código, busca web, busca acadêmica de papers, raciocínio profundo e brainstorming.
+- **Aprendizado de Skills** �?Ensine ao seu bot novas habilidades adicionando arquivos de skill ao seu workspace. À medida que suas necessidades evoluem, evolui também a capacidade do seu tutor.
+- **Presença multicanal** �?Conecte bots a Telegram, Discord, Slack, Feishu, WeChat Work, DingTalk, Matrix, QQ, WhatsApp, e-mail e mais. Seu tutor te encontra onde você está.
+- **Equipe e sub-agentes** �?Lance sub-agentes em background ou orquestre equipes multiagente dentro de um único bot para tarefas complexas e de longa duração.
 
 ```bash
 skat bot create math-tutor --persona "Socratic math teacher who uses probing questions"
@@ -540,34 +540,34 @@ skat bot list                  # Veja todos os seus tutores ativos
 ---
 
 <a id="skat-cli"></a>
-### ⌨️ Skat CLI — Interface nativa para agentes
+### ⌨️ Skat CLI �?Interface nativa para agentes
 
 <div align="center">
 <img src="../../assets/figs/cli-architecture.png" alt="Skat CLI Architecture" width="800">
 </div>
 
-O Skat é totalmente nativo de CLI. Toda capability, base de conhecimento, sessão, Memory e TutorBot está a um comando — sem navegador necessário. A CLI atende tanto humanos (com renderização rica no terminal) quanto agentes de IA (com saída JSON estruturada).
+O Skat é totalmente nativo de CLI. Toda capability, base de conhecimento, sessão, Memory e TutorBot está a um comando �?sem navegador necessário. A CLI atende tanto humanos (com renderização rica no terminal) quanto agentes de IA (com saída JSON estruturada).
 
 Entregue o [`SKILL.md`](../../SKILL.md) na raiz do projeto a qualquer agente que use tools ([nanobot](https://github.com/ldcr6/nanobot) ou qualquer LLM com acesso a tools), e ele pode configurar e operar o Skat autonomamente.
 
-**Execução one-shot** — Rode qualquer capability direto do terminal:
+**Execução one-shot** �?Rode qualquer capability direto do terminal:
 
 ```bash
 skat run chat "Explain the Fourier transform" -t rag --kb textbook
-skat run deep_solve "Prove that √2 is irrational" -t reason
+skat run deep_solve "Prove that �? is irrational" -t reason
 skat run deep_question "Linear algebra" --config num_questions=5
 skat run deep_research "Attention mechanisms in transformers"
 skat run visualize "Draw the architecture of a transformer"
 ```
 
-**REPL interativo** — Uma sessão de chat persistente com troca de modo ao vivo:
+**REPL interativo** �?Uma sessão de chat persistente com troca de modo ao vivo:
 
 ```bash
 skat chat --capability deep_solve --kb my-kb
 # Dentro do REPL: /cap, /tool, /kb, /history, /notebook, /config para alternar em tempo real
 ```
 
-**Ciclo de vida de Knowledge Base** — Construa, consulte e gerencie coleções prontas para RAG inteiramente do terminal:
+**Ciclo de vida de Knowledge Base** �?Construa, consulte e gerencie coleções prontas para RAG inteiramente do terminal:
 
 ```bash
 skat kb create my-kb --doc textbook.pdf       # Criar a partir de documento
@@ -576,14 +576,14 @@ skat kb search my-kb "gradient descent"        # Buscar diretamente
 skat kb set-default my-kb                      # Definir como padrão para todos os comandos
 ```
 
-**Modo de saída dual** — Renderização rica para humanos, JSON estruturado para pipelines:
+**Modo de saída dual** �?Renderização rica para humanos, JSON estruturado para pipelines:
 
 ```bash
 skat run chat "Summarize chapter 3" -f rich    # Saída colorida e formatada
 skat run chat "Summarize chapter 3" -f json    # Eventos JSON delimitados por linha
 ```
 
-**Continuidade de sessão** — Retome qualquer conversa exatamente de onde parou:
+**Continuidade de sessão** �?Retome qualquer conversa exatamente de onde parou:
 
 ```bash
 skat session list                              # Lista todas as sessões
@@ -672,7 +672,7 @@ skat session open <id>                         # Retomar no REPL
 ---
 
 <a id="multi-user"></a>
-### 👥 Multi-usuário — Implantações compartilhadas com workspaces por usuário
+### 👥 Multi-usuário �?Implantações compartilhadas com workspaces por usuário
 
 <div align="center">
 <img src="../../assets/figs/dt-multi-user.png" alt="Multi-User" width="800">
@@ -693,40 +693,40 @@ skat start
 #    O primeiro registro é o único público; esse usuário torna-se admin
 #    e o endpoint /register é fechado automaticamente depois.
 
-# 4. Como admin, navegue até /admin/users → "Add user" para provisionar colegas.
+# 4. Como admin, navegue até /admin/users �?"Add user" para provisionar colegas.
 
-# 5. Para cada usuário, clique no ícone slider → atribua perfis LLM, Knowledge
+# 5. Para cada usuário, clique no ícone slider �?atribua perfis LLM, Knowledge
 #    Bases e Skills. Salve. O usuário agora pode entrar e começar a trabalhar.
 ```
 
 **O que o admin vê:**
 
-- **Página Settings completa** em `/settings` — gerencie provedores LLM / embedding / busca, chaves de API, catálogos de modelo e "Apply" em runtime.
-- **Gerenciamento de usuários** em `/admin/users` — criar, promover, rebaixar e excluir contas. O endpoint público `/register` é fechado automaticamente quando o primeiro admin existe; outras contas passam por `POST /api/v1/auth/users` (somente-admin).
-- **Editor de concessões** — para cada usuário não-admin, escolha os perfis de modelo, Knowledge Bases e Skills que ele pode usar. As concessões carregam **apenas IDs lógicos**; chaves de API nunca cruzam a fronteira da concessão.
-- **Trilha de auditoria** — toda mudança de concessão e acesso a recurso atribuído é registrada em `multi-user/_system/audit/usage.jsonl`.
+- **Página Settings completa** em `/settings` �?gerencie provedores LLM / embedding / busca, chaves de API, catálogos de modelo e "Apply" em runtime.
+- **Gerenciamento de usuários** em `/admin/users` �?criar, promover, rebaixar e excluir contas. O endpoint público `/register` é fechado automaticamente quando o primeiro admin existe; outras contas passam por `POST /api/v1/auth/users` (somente-admin).
+- **Editor de concessões** �?para cada usuário não-admin, escolha os perfis de modelo, Knowledge Bases e Skills que ele pode usar. As concessões carregam **apenas IDs lógicos**; chaves de API nunca cruzam a fronteira da concessão.
+- **Trilha de auditoria** �?toda mudança de concessão e acesso a recurso atribuído é registrada em `multi-user/_system/audit/usage.jsonl`.
 
 **O que os usuários comuns recebem:**
 
-- **Workspace isolado** sob `multi-user/<uid>/` — seu próprio histórico de chat (`chat_history.db`), Memory (`SUMMARY.md` / `PROFILE.md`), notebooks e Knowledge Bases pessoais. Nada é compartilhado por padrão.
+- **Workspace isolado** sob `multi-user/<uid>/` �?seu próprio histórico de chat (`chat_history.db`), Memory (`SUMMARY.md` / `PROFILE.md`), notebooks e Knowledge Bases pessoais. Nada é compartilhado por padrão.
 - **Acesso somente-leitura** a Knowledge Bases e Skills atribuídos pelo admin, exibidos inline ao lado de seus próprios recursos com um badge "Assigned by admin".
-- **Página Settings redigida** — apenas tema, idioma e um resumo dos modelos concedidos. Chaves de API, URLs base e endpoints de provedor nunca são retornados para requisições não-admin.
-- **LLM com escopo** — turnos de chat são roteados pelo modelo atribuído pelo admin. Se nenhum LLM foi concedido, o turno é rejeitado de antemão (sem fallback silencioso para as chaves do admin).
+- **Página Settings redigida** �?apenas tema, idioma e um resumo dos modelos concedidos. Chaves de API, URLs base e endpoints de provedor nunca são retornados para requisições não-admin.
+- **LLM com escopo** �?turnos de chat são roteados pelo modelo atribuído pelo admin. Se nenhum LLM foi concedido, o turno é rejeitado de antemão (sem fallback silencioso para as chaves do admin).
 
 **Layout do workspace:**
 
 ```
 multi-user/
 ├── _system/
-│   ├── auth/users.json          # Hashed credentials, roles
-│   ├── auth/auth_secret         # JWT signing secret (auto-generated)
-│   ├── grants/<uid>.json        # Per-user resource grants (admin-managed)
-│   └── audit/usage.jsonl        # Audit trail
+�?  ├── auth/users.json          # Hashed credentials, roles
+�?  ├── auth/auth_secret         # JWT signing secret (auto-generated)
+�?  ├── grants/<uid>.json        # Per-user resource grants (admin-managed)
+�?  └── audit/usage.jsonl        # Audit trail
 └── <uid>/
     ├── user/
-    │   ├── chat_history.db
-    │   ├── settings/interface.json
-    │   └── workspace/{chat,co-writer,book,...}
+    �?  ├── chat_history.db
+    �?  ├── settings/interface.json
+    �?  └── workspace/{chat,co-writer,book,...}
     ├── memory/{SUMMARY.md,PROFILE.md}
     └── knowledge_bases/...
 ```
@@ -735,7 +735,7 @@ multi-user/
 
 | Configuração | Obrigatório | Descrição |
 |:---|:---|:---|
-| `data/user/settings/auth.json: enabled` | Sim | Defina como `true` para habilitar auth multiusuário. Padrão `false` (modo single-user — caminhos de admin em todo lugar). |
+| `data/user/settings/auth.json: enabled` | Sim | Defina como `true` para habilitar auth multiusuário. Padrão `false` (modo single-user �?caminhos de admin em todo lugar). |
 | `multi-user/_system/auth/auth_secret` | Recomendado | Segredo de assinatura JWT. Gerado automaticamente no primeiro boot autenticado se ausente. |
 | `data/user/settings/auth.json: token_expire_hours` | Não | Lifetime do JWT; padrão `24`. |
 | `data/user/settings/auth.json: username/password_hash` | Não | Credencial opcional headless de bootstrap single-user. Deixe em branco ao usar registro pelo navegador. |
@@ -758,7 +758,7 @@ O Skat se apoia nos ombros de projetos open-source excelentes:
 
 **Do ecossistema ldcr6:**
 
-| [⚡ LightRAG](https://github.com/ldcr6/LightRAG) | [🤖 AutoAgent](https://github.com/ldcr6/AutoAgent) | [🔬 AI-Researcher](https://github.com/ldcr6/AI-Researcher) | [🧬 nanobot](https://github.com/ldcr6/nanobot) |
+| [�?LightRAG](https://github.com/ldcr6/LightRAG) | [🤖 AutoAgent](https://github.com/ldcr6/AutoAgent) | [🔬 AI-Researcher](https://github.com/ldcr6/AI-Researcher) | [🧬 nanobot](https://github.com/ldcr6/nanobot) |
 |:---:|:---:|:---:|:---:|
 | RAG simples e rápido | Framework de agentes sem código | Pesquisa automatizada | Agente de IA ultraleve |
 
@@ -777,7 +777,7 @@ Esperamos que o Skat seja um presente para a comunidade. 🎁
 
 Veja [CONTRIBUTING.md](../../CONTRIBUTING.md) para diretrizes sobre como configurar seu ambiente de desenvolvimento, padrões de código e fluxo de pull request.
 
-## ⭐ Histórico de estrelas
+## �?Histórico de estrelas
 
 <div align="center">
 
@@ -805,7 +805,7 @@ Veja [CONTRIBUTING.md](../../CONTRIBUTING.md) para diretrizes sobre como configu
 
 **[Skat](https://github.com/ldcr6)**
 
-[⭐ Marque uma estrela](https://github.com/ldcr6/Skat/stargazers) · [🐛 Reporte um bug](https://github.com/ldcr6/Skat/issues) · [💬 Discussões](https://github.com/ldcr6/Skat/discussions)
+[�?Marque uma estrela](https://github.com/ldcr6/Skat/stargazers) · [🐛 Reporte um bug](https://github.com/ldcr6/Skat/issues) · [💬 Discussões](https://github.com/ldcr6/Skat/discussions)
 
 ---
 

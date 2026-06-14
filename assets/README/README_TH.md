@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../../assets/logo.png" alt="Skat" width="140" style="border-radius: 15px;">
+<img src="../../assets/banner.png" alt="Skat" height="56">
 
 # Skat: ผู้ช่วยติวส่วนบุคคลแบบ Agent-Native
 
@@ -14,7 +14,7 @@
 [![Feishu](https://img.shields.io/badge/Feishu-Group-00D4AA?style=flat-square&logo=feishu&logoColor=white)](../../Communication.md)
 [![WeChat](https://img.shields.io/badge/WeChat-Group-07C160?style=flat-square&logo=wechat&logoColor=white)](https://github.com/ldcr6/Skat/issues/78)
 
-[คุณสมบัติเด่น](#-คุณสมบัติเด่น) · [เริ่มต้นใช้งาน](#-เริ่มต้นใช้งาน) · [สำรวจความสามารถ](#-สำรวจ-skat) · [TutorBot](#-tutorbot--ติวเตอร์-ai-แบบถาวรและอัตโนมัติ) · [CLI](#%EF%B8%8F-skat-cli--อินเทอร์เฟซแบบ-agent-native) · [ชุมชน](#-ชุมชนและระบบนิเวศ)
+[คุณสมบัติเด่น](#-คุณสมบัติเด่�? · [เริ่มต้นใช้งาน](#-เริ่มต้นใช้งา�? · [สำรวจความสามารถ](#-สำรว�?skat) · [TutorBot](#-tutorbot--ติวเตอร์-ai-แบบถาวรและอัตโนมัต�? · [CLI](#%EF%B8%8F-skat-cli--อินเทอร์เฟซแบ�?agent-native) · [ชุมชน](#-ชุมชนและระบบนิเวศ)
 
 [🇺🇸 English](../../README.md) · [🇨🇳 中文](README_CN.md) · [🇯🇵 日本語](README_JA.md) · [🇪🇸 Español](README_ES.md) · [🇫🇷 Français](README_FR.md) · [🇸🇦 العربية](README_AR.md) · [🇷🇺 Русский](README_RU.md) · [🇮🇳 हिन्दी](README_HI.md) · [🇵🇹 Português](README_PT.md) · [🇹🇭 ภาษาไทย](README_TH.md) · 🇵🇱 [Polski](README_PL.md)
 
@@ -22,8 +22,7 @@
 
 ---
 
-> 🤝 **ยินดีรับทุกรูปแบบการมีส่วนร่วม!** ดู [คู่มือการมีส่วนร่วม](../../CONTRIBUTING.md) สำหรับกลยุทธ์สาขา มาตรฐานโค้ด และจุดเริ่มต้น
-
+> 🤝 **ยินดีรับทุกรูปแบบการมีส่วนร่วม!** ดู [คู่มือการมีส่วนร่วม](../../CONTRIBUTING.md) สำหรับกลยุทธ์สาข�?มาตรฐานโค้�?และจุดเริ่มต้�?
 ### 📦 ประวัติการเผยแพร่
 
 
@@ -38,7 +37,7 @@
 
 
 <details>
-<summary><b>รุ่นที่ผ่านมา (มากกว่า 2 สัปดาห์ที่แล้ว)</b></summary>
+<summary><b>รุ่นที่ผ่านม�?(มากกว่�?2 สัปดาห์ที่แล้ว)</b></summary>
 
 
 
@@ -65,50 +64,45 @@
 
 </details>
 
-### 📰 ข่าวสาร
+### 📰 ข่าวสา�?
 
 
 
 
 
 
-
-## ✨ คุณสมบัติเด่น
-
-- **พื้นที่แชตแบบรวมศูนย์** — 6 โหมดในเธรดเดียว: Chat, Deep Solve, Quiz Generation, Deep Research, Math Animator และ Visualize ใช้บริบทร่วมกัน เริ่มจากถามง่าย ไปสู่การแก้ปัญหาแบบหลายเอเจนต์ สร้างภาพความคิด ออกแบบทดสอบ และเจาะลึกงานวิจัยโดยไม่เสียประวัติ
-- **AI Co-Writer** — พื้นที่ Markdown หลายเอกสาร AI เป็นผู้ร่วมเขียนระดับแรก: Rewrite, Expand, Shorten ดึงบริบทจาก knowledge base และเว็บ
-- **Book Engine** — เปลี่ยนวัสดุของคุณเป็น «หนังสือมีชีวิต» แบบมีโครงสร้างและโต้ตอบได้ ไปป์ไลน์หลายเอเจนต์ 13 ประเภทบล็อก (แบบทดสอบ แฟลชการ์ด ไทม์ไลน์ กราฟแนวคิด ฯลฯ)
-- **Knowledge Hub** — สร้าง knowledge base แบบ RAG-ready สมุดบันทึกสีสัน ธนาคารคำถาม และ Skills กำหนดสไตล์การสอน
-- **Persistent Memory** — Skat สร้างโปรไฟล์ผู้เรียนที่เติบโตอยู่ตลอดเวลา ใช้ร่วมกันข้ามทุกฟีเจอร์และทุก TutorBot ยิ่งใช้ยิ่งแม่นยำ
-- **TutorBot ส่วนตัว** — ไม่ใช่แค่ chatbot แต่เป็นติวเตอร์อัตโนมัติที่มี workspace, memory, บุคลิก และทักษะของตัวเอง ขับเคลื่อนโดย [nanobot](https://github.com/ldcr6/nanobot)
-- **Agent-Native CLI** — ทุกความสามารถ, knowledge base, session และ TutorBot ผ่านคำสั่งเดียว Rich และ JSON มอบ [`SKILL.md`](../../SKILL.md) ให้ agent
+## �?คุณสมบัติเด่�?
+- **พื้นที่แชตแบบรวมศูนย�?* �?6 โหมดในเธรดเดียว: Chat, Deep Solve, Quiz Generation, Deep Research, Math Animator แล�?Visualize ใช้บริบทร่วมกั�?เริ่มจากถามง่าย ไปสู่การแก้ปัญหาแบบหลายเอเจนต์ สร้างภาพความคิ�?ออกแบบทดสอ�?และเจาะลึกงานวิจัยโดยไม่เสียประวัติ
+- **AI Co-Writer** �?พื้นที�?Markdown หลายเอกสา�?AI เป็นผู้ร่วมเขียนระดับแรก: Rewrite, Expand, Shorten ดึงบริบทจา�?knowledge base และเว็�?- **Book Engine** �?เปลี่ยนวัสดุของคุณเป็�?«หนังสือมีชีวิต» แบบมีโครงสร้างและโต้ตอบได้ ไปป์ไลน์หลายเอเจนต์ 13 ประเภทบล็อ�?(แบบทดสอบ แฟลชการ์�?ไทม์ไลน์ กราฟแนวคิด ฯล�?
+- **Knowledge Hub** �?สร้า�?knowledge base แบ�?RAG-ready สมุดบันทึกสีสั�?ธนาคารคำถา�?แล�?Skills กำหนดสไตล์การสอน
+- **Persistent Memory** �?Skat สร้างโปรไฟล์ผู้เรียนที่เติบโตอยู่ตลอดเวล�?ใช้ร่วมกันข้ามทุกฟีเจอร์และทุก TutorBot ยิ่งใช้ยิ่งแม่นย�?- **TutorBot ส่วนตั�?* �?ไม่ใช่แค�?chatbot แต่เป็นติวเตอร์อัตโนมัติที่มี workspace, memory, บุคลิก และทักษะของตัวเอง ขับเคลื่อนโด�?[nanobot](https://github.com/ldcr6/nanobot)
+- **Agent-Native CLI** �?ทุกความสามาร�? knowledge base, session แล�?TutorBot ผ่านคำสั่งเดียว Rich แล�?JSON มอ�?[`SKILL.md`](../../SKILL.md) ให�?agent
 
 ---
 
-## 🚀 เริ่มต้นใช้งาน
-
+## 🚀 เริ่มต้นใช้งา�?
 ### ข้อกำหนดเบื้องต้น
 
 ก่อนเริ่ม ตรวจสอบว่ามีเครื่องมือต่อไปนี้ติดตั้งแล้ว:
 
-| ข้อกำหนด | เวอร์ชัน | ตรวจสอบ | หมายเหตุ |
+| ข้อกำหนด | เวอร์ชั�?| ตรวจสอ�?| หมายเหต�?|
 |:---|:---|:---|:---|
-| [Git](https://git-scm.com/) | ใดก็ได้ | `git --version` | สำหรับ clone โปรเจกต์ |
-| [Python](https://www.python.org/downloads/) | 3.11+ | `python --version` | รัน backend |
+| [Git](https://git-scm.com/) | ใดก็ได�?| `git --version` | สำหรับ clone โปรเจกต์ |
+| [Python](https://www.python.org/downloads/) | 3.11+ | `python --version` | รั�?backend |
 | [Node.js](https://nodejs.org/) | 20.9+ | `node --version` | frontend runtime สำหรับการติดตั้ง Web ในเครื่อง |
-| [npm](https://www.npmjs.com/) | มากับ Node.js | `npm --version` | ติดตั้งพร้อม Node.js |
+| [npm](https://www.npmjs.com/) | มากั�?Node.js | `npm --version` | ติดตั้งพร้อม Node.js |
 
-คุณยังต้องมี **API Key** จากผู้ให้บริการ LLM อย่างน้อยหนึ่งราย (เช่น [OpenAI](https://platform.openai.com/api-keys), [DeepSeek](https://platform.deepseek.com/), [Anthropic](https://console.anthropic.com/)) Setup Tour จะนำทางการกรอก
+คุณยังต้องมี **API Key** จากผู้ให้บริกา�?LLM อย่างน้อยหนึ่งรา�?(เช่�?[OpenAI](https://platform.openai.com/api-keys), [DeepSeek](https://platform.deepseek.com/), [Anthropic](https://console.anthropic.com/)) Setup Tour จะนำทางการกรอก
 
-### ตัวเลือก A — Setup Tour (แนะนำ)
+### ตัวเลือก A �?Setup Tour (แนะน�?
 
-**สคริปต์ CLI แบบโต้ตอบเพียงตัวเดียว** พาคุณจาก clone สดใหม่ไปจนถึงแอปที่รันได้ — ไม่ต้อง `pip install` หรือ `npm install` หรือแก้ `data/user/settings/*.json` เอง ทุกอย่างถูกตรวจหา ติดตั้ง และตั้งค่าในขั้นแนะนำ 7 ขั้น
+**สคริปต�?CLI แบบโต้ตอบเพียงตัวเดียว** พาคุณจาก clone สดใหม่ไปจนถึงแอปที่รันได�?�?ไม่ต้อ�?`pip install` หรือ `npm install` หรือแก�?`data/user/settings/*.json` เอง ทุกอย่างถูกตรวจห�?ติดตั้�?และตั้งค่าในขั้นแนะน�?7 ขั้น
 
 ```bash
 git clone https://github.com/ldcr6/Skat.git
 cd Skat
 
-# สร้าง Python virtual environment (เลือกอย่างใดอย่างหนึ่ง):
+# สร้า�?Python virtual environment (เลือกอย่างใดอย่างหนึ่�?:
 conda create -n skat python=3.11 && conda activate skat   # Anaconda/Miniconda
 python -m venv .venv && source .venv/bin/activate                    # macOS/Linux
 python -m venv .venv && .venv\Scripts\activate                       # Windows
@@ -117,19 +111,19 @@ python -m venv .venv && .venv\Scripts\activate                       # Windows
 python scripts/start_tour.py
 ```
 
-เมื่อตัวช่วยจบ:
+เมื่อตัวช่วยจ�?
 
 ```bash
 python scripts/start_web.py
 ```
 
-> **การเปิดใช้งานประจำวัน** — โดยทั่วไปรัน Tour แค่ครั้งเดียว หลังจากนั้นใช้ `python scripts/start_web.py` เพื่อสตาร์ท backend กับ frontend พร้อมกัน (URL ฝั่ง frontend แสดงในเทอร์มินัล) รัน `start_tour.py` อีกครั้งเฉพาะเมื่อต้องตั้งค่า provider ใหม่ เปลี่ยนพอร์ต หรือติดตั้งส่วนเสริมที่ขาด ในหน้า **Settings** ของเว็บกด **Run Tour** เพื่อเล่น walkthrough แบบเน้นจุดอีกครั้ง
+> **การเปิดใช้งานประจำวั�?* �?โดยทั่วไปรัน Tour แค่ครั้งเดียว หลังจากนั้นใช้ `python scripts/start_web.py` เพื่อสตาร์ท backend กั�?frontend พร้อมกัน (URL ฝั่ง frontend แสดงในเทอร์มินั�? รั�?`start_tour.py` อีกครั้งเฉพาะเมื่อต้องตั้งค่�?provider ใหม่ เปลี่ยนพอร์�?หรือติดตั้งส่วนเสริมที่ขาด ในหน้า **Settings** ของเว็บก�?**Run Tour** เพื่อเล่�?walkthrough แบบเน้นจุดอีกครั้ง
 
-### ตัวเลือก B — ติดตั้งเองแบบ Local
+### ตัวเลือก B �?ติดตั้งเองแบ�?Local
 
 หากคุณต้องการควบคุมทุกขั้นตอนด้วยตัวเอง ให้ติดตั้งและตั้งค่าตามนี้
 
-**1. ติดตั้ง dependency**
+**1. ติดตั้�?dependency**
 
 ```bash
 git clone https://github.com/ldcr6/Skat.git
@@ -142,13 +136,13 @@ pip install -e ".[server]"
 cd web && npm install && cd ..
 ```
 
-**2. ตั้งค่า runtime settings**
+**2. ตั้งค่�?runtime settings**
 
 ```bash
 python scripts/start_tour.py
 ```
 
-แก้ไขไฟล์ `data/user/settings/*.json` และกรอกค่าที่จำเป็นอย่างน้อยดังนี้:
+แก้ไขไฟล�?`data/user/settings/*.json` และกรอกค่าที่จำเป็นอย่างน้อยดังนี้:
 
 ```jsonc
 // Runtime configuration now lives in data/user/settings/.
@@ -159,17 +153,17 @@ python scripts/start_tour.py
 ```
 
 <details>
-<summary><b>ผู้ให้บริการ LLM ที่รองรับ</b></summary>
+<summary><b>ผู้ให้บริการ LLM ที่รองรั�?/b></summary>
 
-| ผู้ให้บริการ | Binding | Base URL เริ่มต้น |
+| ผู้ให้บริการ | Binding | Base URL เริ่มต้�?|
 |:--|:--|:--|
 | AiHubMix | `aihubmix` | `https://aihubmix.com/v1` |
 | Anthropic | `anthropic` | `https://api.anthropic.com/v1` |
-| Azure OpenAI | `azure_openai` | — |
+| Azure OpenAI | `azure_openai` | �?|
 | BytePlus | `byteplus` | `https://ark.ap-southeast.bytepluses.com/api/v3` |
 | BytePlus Coding Plan | `byteplus_coding_plan` | `https://ark.ap-southeast.bytepluses.com/api/coding/v3` |
-| Custom | `custom` | — |
-| Custom (Anthropic API) | `custom_anthropic` | — |
+| Custom | `custom` | �?|
+| Custom (Anthropic API) | `custom_anthropic` | �?|
 | DashScope | `dashscope` | `https://dashscope.aliyuncs.com/compatible-mode/v1` |
 | DeepSeek | `deepseek` | `https://api.deepseek.com` |
 | Gemini | `gemini` | `https://generativelanguage.googleapis.com/v1beta/openai/` |
@@ -189,7 +183,7 @@ python scripts/start_tour.py
 | Qianfan | `qianfan` | `https://qianfan.baidubce.com/v2` |
 | SiliconFlow | `siliconflow` | `https://api.siliconflow.cn/v1` |
 | Step Fun | `stepfun` | `https://api.stepfun.com/v1` |
-| vLLM/Local | `vllm` | — |
+| vLLM/Local | `vllm` | �?|
 | VolcEngine | `volcengine` | `https://ark.cn-beijing.volces.com/api/v3` |
 | VolcEngine Coding Plan | `volcengine_coding_plan` | `https://ark.cn-beijing.volces.com/api/coding/v3` |
 | Xiaomi MIMO | `xiaomi_mimo` | `https://api.xiaomimimo.com/v1` |
@@ -198,69 +192,66 @@ python scripts/start_tour.py
 </details>
 
 <details>
-<summary><b>ผู้ให้บริการ Embedding ที่รองรับ</b></summary>
+<summary><b>ผู้ให้บริการ Embedding ที่รองรั�?/b></summary>
 
-| ผู้ให้บริการ | Binding | ตัวอย่างโมเดล | Dimension เริ่มต้น |
+| ผู้ให้บริการ | Binding | ตัวอย่างโมเดล | Dimension เริ่มต้�?|
 |:--|:--|:--|:--|
 | OpenAI | `openai` | `text-embedding-3-large` | 3072 |
-| Azure OpenAI | `azure_openai` | deployment name | — |
+| Azure OpenAI | `azure_openai` | deployment name | �?|
 | Cohere | `cohere` | `embed-v4.0` | 1024 |
 | Jina | `jina` | `jina-embeddings-v3` | 1024 |
 | Ollama | `ollama` | `nomic-embed-text` | 768 |
-| vLLM / LM Studio | `vllm` | โมเดล embedding ใดก็ได้ | — |
-| OpenAI-compatible | `custom` | — | — |
+| vLLM / LM Studio | `vllm` | โมเดล embedding ใดก็ได�?| �?|
+| OpenAI-compatible | `custom` | �?| �?|
 
-ผู้ให้บริการที่เข้ากันได้กับ OpenAI (DashScope, SiliconFlow ฯลฯ) ใช้ผ่าน binding `custom` หรือ `openai` ได้
-
+ผู้ให้บริการที่เข้ากันได้กับ OpenAI (DashScope, SiliconFlow ฯล�? ใช้ผ่า�?binding `custom` หรือ `openai` ได�?
 </details>
 
 <details>
-<summary><b>ผู้ให้บริการ Web Search ที่รองรับ</b></summary>
+<summary><b>ผู้ให้บริการ Web Search ที่รองรั�?/b></summary>
 
-| ผู้ให้บริการ | Env Key | หมายเหตุ |
+| ผู้ให้บริการ | Env Key | หมายเหต�?|
 |:--|:--|:--|
-| Brave | `BRAVE_API_KEY` | แนะนำ, มี free tier |
+| Brave | `BRAVE_API_KEY` | แนะน�? มี free tier |
 | Tavily | `TAVILY_API_KEY` | |
 | Serper | `SERPER_API_KEY` | ผลการค้นหา Google ผ่าน Serper |
 | Jina | `JINA_API_KEY` | |
-| SearXNG | — | Self-hosted, ไม่ต้องใช้ API key |
-| DuckDuckGo | — | ไม่ต้องใช้ API key |
-| Perplexity | `PERPLEXITY_API_KEY` | ต้องใช้ API key |
+| SearXNG | �?| Self-hosted, ไม่ต้องใช้ API key |
+| DuckDuckGo | �?| ไม่ต้องใช้ API key |
+| Perplexity | `PERPLEXITY_API_KEY` | ต้องใช�?API key |
 
 </details>
 
 **3. เริ่มบริการ**
 
-วิธีที่เร็วที่สุด:
+วิธีที่เร็วที่สุ�?
 
 ```bash
 python scripts/start_web.py
 ```
 
-คำสั่งนี้จะสตาร์ททั้ง backend และ frontend พร้อมเปิดเบราว์เซอร์ให้โดยอัตโนมัติ
-
-หรือรันแยกเทอร์มินัล:
+คำสั่งนี้จะสตาร์ททั้�?backend แล�?frontend พร้อมเปิดเบราว์เซอร์ให้โดยอัตโนมัต�?
+หรือรันแยกเทอร์มินั�?
 
 ```bash
 # Backend (FastAPI)
 python -m skat.api.run_server
 
-# Frontend (Next.js) — เปิดอีกเทอร์มินัลหนึ่ง
+# Frontend (Next.js) �?เปิดอีกเทอร์มินัลหนึ่ง
 cd web && npm run dev -- -p 3782
 ```
 
-| Service | Port เริ่มต้น |
+| Service | Port เริ่มต้�?|
 |:---:|:---:|
 | Backend | `8001` |
 | Frontend | `3782` |
 
-เปิด [http://localhost:3782](http://localhost:3782) แล้วพร้อมใช้งาน
+เปิ�?[http://localhost:3782](http://localhost:3782) แล้วพร้อมใช้งา�?
+### ตัวเลือก C �?ติดตั้งด้ว�?Docker
 
-### ตัวเลือก C — ติดตั้งด้วย Docker
+Docker ช่วยรว�?backend แล�?frontend ไว้ในคอนเทนเนอร์เดียว จึงไม่จำเป็นต้องติดตั้ง Python หรือ Node.js บนเครื่องโดยตรง
 
-Docker ช่วยรวม backend และ frontend ไว้ในคอนเทนเนอร์เดียว จึงไม่จำเป็นต้องติดตั้ง Python หรือ Node.js บนเครื่องโดยตรง
-
-**1. สร้าง runtime settings** (จำเป็นสำหรับทุกตัวเลือก)
+**1. สร้า�?runtime settings** (จำเป็นสำหรับทุกตัวเลือก)
 
 ```bash
 git clone https://github.com/ldcr6/Skat.git
@@ -268,11 +259,11 @@ cd Skat
 python scripts/start_tour.py
 ```
 
-แก้ไข `data/user/settings/*.json` และกรอกค่าที่จำเป็น (เหมือน [ตัวเลือก B](#ตัวเลือก-b--ติดตั้งเองแบบ-local) ด้านบน)
+แก้ไ�?`data/user/settings/*.json` และกรอกค่าที่จำเป็�?(เหมือ�?[ตัวเลือก B](#ตัวเลือก-b--ติดตั้งเองแบ�?local) ด้านบน)
 
-**2a. ดึง image ทางการ (แนะนำ)**
+**2a. ดึ�?image ทางการ (แนะน�?**
 
-Image ทางการเผยแพร่ที่ [GitHub Container Registry](https://github.com/ldcr6/Skat/pkgs/container/skat) ทุกครั้งที่ release สำหรับ `linux/amd64` และ `linux/arm64`
+Image ทางการเผยแพร่ที�?[GitHub Container Registry](https://github.com/ldcr6/Skat/pkgs/container/skat) ทุกครั้งที�?release สำหรับ `linux/amd64` แล�?`linux/arm64`
 
 ```bash
 python scripts/docker_compose.py -f docker-compose.ghcr.yml up -d
@@ -284,27 +275,26 @@ python scripts/docker_compose.py -f docker-compose.ghcr.yml up -d
 image: ghcr.io/ldcr6/skat:1.0.0  # หรือ :latest
 ```
 
-**2b. Build จาก source**
+**2b. Build จา�?source**
 
 ```bash
 python scripts/docker_compose.py up -d
 ```
 
-คำสั่งนี้จะ build image จาก `Dockerfile` และเริ่มคอนเทนเนอร์
+คำสั่งนี้จ�?build image จา�?`Dockerfile` และเริ่มคอนเทนเนอร์
 
 **3. ตรวจสอบและจัดการ**
 
-เปิด [http://localhost:3782](http://localhost:3782) เมื่อคอนเทนเนอร์พร้อมแล้ว
-
+เปิ�?[http://localhost:3782](http://localhost:3782) เมื่อคอนเทนเนอร์พร้อมแล้�?
 ```bash
 python scripts/docker_compose.py logs -f   # ดู log
 python scripts/docker_compose.py down       # หยุดและลบคอนเทนเนอร์
 ```
 
 <details>
-<summary><b>Deploy บน Cloud / เซิร์ฟเวอร์ระยะไกล</b></summary>
+<summary><b>Deploy บน Cloud / เซิร์ฟเวอร์ระยะไก�?/b></summary>
 
-เมื่อ deploy บนเซิร์ฟเวอร์ระยะไกล เบราว์เซอร์ต้องรู้ URL สาธารณะของ backend API เพิ่มตัวแปรอีกหนึ่งตัวใน `data/user/settings/*.json`:
+เมื่อ deploy บนเซิร์ฟเวอร์ระยะไก�?เบราว์เซอร์ต้องรู�?URL สาธารณะของ backend API เพิ่มตัวแปรอีกหนึ่งตัวใ�?`data/user/settings/*.json`:
 
 ```json
 {
@@ -312,16 +302,16 @@ python scripts/docker_compose.py down       # หยุดและลบคอ�
 }
 ```
 
-Frontend startup script จะใช้ค่านี้ตอน runtime — ไม่ต้อง rebuild
+Frontend startup script จะใช้ค่านี้ตอน runtime �?ไม่ต้อ�?rebuild
 
 </details>
 
 <details>
-<summary><b>การยืนยันตัวตน (สำหรับการ deploy สาธารณะ)</b></summary>
+<summary><b>การยืนยันตัวตน (สำหรับกา�?deploy สาธารณ�?</b></summary>
 
-การยืนยันตัวตน **ปิดใช้งานโดยค่าเริ่มต้น** — ไม่ต้องเข้าสู่ระบบบน localhost สำหรับการ deploy แบบ multi-tenant ดูส่วน [มัลติยูเซอร์](#multi-user) ด้านล่าง
+การยืนยันตัวตน **ปิดใช้งานโดยค่าเริ่มต้�?* �?ไม่ต้องเข้าสู่ระบบบน localhost สำหรับกา�?deploy แบ�?multi-tenant ดูส่วน [มัลติยูเซอร์](#multi-user) ด้านล่าง
 
-**ผู้ใช้คนเดียวแบบ headless (ไม่มีขั้นตอน `/register`):** กำหนดค่าล่วงหน้าผ่าน env vars:
+**ผู้ใช้คนเดียวแบ�?headless (ไม่มีขั้นตอน `/register`):** กำหนดค่าล่วงหน้าผ่าน env vars:
 
 ```bash
 python -c "from skat.services.auth import hash_password; print(hash_password('yourpassword'))"
@@ -340,10 +330,8 @@ python -c "from skat.services.auth import hash_password; print(hash_password('yo
 <details>
 <summary><b>PocketBase sidecar (ยืนยันตัวตนและจัดเก็บข้อมูลเสริม)</b></summary>
 
-PocketBase เป็น backend เบาแบบ optional ที่แทนที่การยืนยันตัวตน SQLite/JSON ในตัว
-
-> ⚠️ **PocketBase mode ใช้ได้กับผู้ใช้คนเดียวเท่านั้นในปัจจุบัน** สคีมาเริ่มต้นไม่มีฟิลด์ `role` ใน `users` และ queries ไม่ถูกกรองตาม `user_id` Multi-user: ปล่อย `integrations.pocketbase_url` ว่างไว้
-
+PocketBase เป็�?backend เบาแบ�?optional ที่แทนที่การยืนยันตัวต�?SQLite/JSON ในตั�?
+> ⚠️ **PocketBase mode ใช้ได้กับผู้ใช้คนเดียวเท่านั้นในปัจจุบั�?* สคีมาเริ่มต้นไม่มีฟิลด�?`role` ใน `users` แล�?queries ไม่ถูกกรองตา�?`user_id` Multi-user: ปล่อ�?`integrations.pocketbase_url` ว่างไว�?
 ```bash
 python scripts/docker_compose.py up -d
 open http://localhost:8090/_/
@@ -364,20 +352,19 @@ python scripts/pb_setup.py
 <details>
 <summary><b>Development mode (hot-reload)</b></summary>
 
-เพิ่ม dev override เพื่อ mount source code และเปิด hot-reload สำหรับทั้งสองบริการ:
+เพิ่ม dev override เพื่อ mount source code และเปิ�?hot-reload สำหรับทั้งสองบริกา�?
 
 ```bash
 python scripts/docker_compose.py -f docker-compose.yml -f docker-compose.dev.yml up
 ```
 
-การเปลี่ยนแปลงใน `skat/`, `skat_cli/`, `scripts/` และ `web/` จะมีผลทันที
-
+การเปลี่ยนแปลงใน `skat/`, `skat_cli/`, `scripts/` แล�?`web/` จะมีผลทันท�?
 </details>
 
 <details>
-<summary><b>กำหนด Port เอง</b></summary>
+<summary><b>กำหน�?Port เอง</b></summary>
 
-แก้ไข port เริ่มต้นใน `data/user/settings/*.json`:
+แก้ไ�?port เริ่มต้นใ�?`data/user/settings/*.json`:
 
 ```json
 {
@@ -386,7 +373,7 @@ python scripts/docker_compose.py -f docker-compose.yml -f docker-compose.dev.yml
 }
 ```
 
-จากนั้นรีสตาร์ท:
+จากนั้นรีสตาร์�?
 
 ```bash
 python scripts/docker_compose.py up -d     # หรือ python scripts/docker_compose.py -f docker-compose.ghcr.yml up -d
@@ -395,15 +382,15 @@ python scripts/docker_compose.py up -d     # หรือ python scripts/docker_
 </details>
 
 <details>
-<summary><b>การเก็บข้อมูลถาวร (Data persistence)</b></summary>
+<summary><b>การเก็บข้อมูลถาว�?(Data persistence)</b></summary>
 
-ข้อมูลผู้ใช้และ knowledge base เก็บผ่าน Docker volume ที่ map กับ directory ในเครื่อง:
+ข้อมูลผู้ใช้แล�?knowledge base เก็บผ่า�?Docker volume ที�?map กั�?directory ในเครื่อง:
 
 | Container path | Host path | เนื้อหา |
 |:---|:---|:---|
 | `/app/data/user` | `./data/user` | Settings, workspace, sessions, logs |
-| `/app/data/memory` | `./data/memory` | หน่วยความจำระยะยาวที่ใช้ร่วมกัน (`SUMMARY.md`, `PROFILE.md`) |
-| `/app/data/knowledge_bases` | `./data/knowledge_bases` | เอกสารที่อัปโหลด & vector indices |
+| `/app/data/memory` | `./data/memory` | หน่วยความจำระยะยาวที่ใช้ร่วมกั�?(`SUMMARY.md`, `PROFILE.md`) |
+| `/app/data/knowledge_bases` | `./data/knowledge_bases` | เอกสารที่อัปโหล�?& vector indices |
 
 Directory เหล่านี้จะอยู่หลังจาก `python scripts/docker_compose.py down` และถูกนำมาใช้ใหม่เมื่อ `python scripts/docker_compose.py up` ครั้งต่อไป
 
@@ -418,118 +405,108 @@ Docker startup is JSON-driven via `scripts/docker_compose.py`; use `data/user/se
 
 </details>
 
-### ตัวเลือก D — ใช้เฉพาะ CLI
+### ตัวเลือก D �?ใช้เฉพาะ CLI
 
-หากคุณต้องการเฉพาะ command-line interface โดยไม่ใช้เว็บ frontend:
+หากคุณต้องการเฉพาะ command-line interface โดยไม่ใช้เว็�?frontend:
 
 ```bash
 pip install -e ".[cli]"
 skat chat                                   # Interactive REPL
-skat run chat "Explain Fourier transform"   # เรียกใช้ capability แบบ one-shot
+skat run chat "Explain Fourier transform"   # เรียกใช�?capability แบ�?one-shot
 skat run deep_solve "Solve x^2 = 4"         # แก้ปัญหาแบบหลายเอเจนต์
-skat kb create my-kb --doc textbook.pdf     # สร้าง knowledge base
+skat kb create my-kb --doc textbook.pdf     # สร้า�?knowledge base
 ```
 
-> ดูรายละเอียดเพิ่มเติมที่ [Skat CLI](#%EF%B8%8F-skat-cli--อินเทอร์เฟซแบบ-agent-native)
+> ดูรายละเอียดเพิ่มเติมที่ [Skat CLI](#%EF%B8%8F-skat-cli--อินเทอร์เฟซแบ�?agent-native)
 
 ---
 
-## 📖 สำรวจ Skat
+## 📖 สำรว�?Skat
 
 <div align="center">
-<img src="../../assets/figs/skat-architecture.png" alt="สถาปัตยกรรม Skat" width="800">
+<img src="../../assets/figs/skat-architecture.png" alt="สถาปัตยกรร�?Skat" width="800">
 </div>
 
-### 💬 Chat — พื้นที่ทำงานอัจฉริยะแบบรวม
+### 💬 Chat �?พื้นที่ทำงานอัจฉริยะแบบรวม
 
 <div align="center">
-<img src="../../assets/figs/dt-chat.png" alt="พื้นที่ Chat" width="800">
+<img src="../../assets/figs/dt-chat.png" alt="พื้นที�?Chat" width="800">
 </div>
 
-Skat รวม 6 โหมดหลักไว้ใน workspace เดียว โดยใช้ **ระบบจัดการบริบทร่วมกัน** ทำให้ประวัติการสนทนา knowledge base และแหล่งอ้างอิงต่อเนื่องข้ามโหมดได้ — สลับไปมาได้อิสระในหัวข้อเดียวกัน
-
-| โหมด | หน้าที่ |
+Skat รว�?6 โหมดหลักไว้ใ�?workspace เดียว โดยใช้ **ระบบจัดการบริบทร่วมกัน** ทำให้ประวัติการสนทนา knowledge base และแหล่งอ้างอิงต่อเนื่องข้ามโหมดได้ �?สลับไปมาได้อิสระในหัวข้อเดียวกั�?
+| โหมด | หน้าที�?|
 |:---|:---|
-| **Chat** | สนทนาแบบยืดหยุ่น พร้อมเปิดใช้ RAG, web search, code execution, deep reasoning, brainstorming และ paper search ได้ตามต้องการ |
-| **Deep Solve** | แก้ปัญหาแบบหลายเอเจนต์ โดยวางแผน สืบค้น แก้โจทย์ และตรวจสอบ พร้อม citation อย่างเป็นระบบ |
+| **Chat** | สนทนาแบบยืดหยุ่น พร้อมเปิดใช้ RAG, web search, code execution, deep reasoning, brainstorming แล�?paper search ได้ตามต้องกา�?|
+| **Deep Solve** | แก้ปัญหาแบบหลายเอเจนต์ โดยวางแผ�?สืบค้น แก้โจทย์ และตรวจสอบ พร้อ�?citation อย่างเป็นระบ�?|
 | **Quiz Generation** | สร้างแบบทดสอบจาก knowledge base พร้อมตรวจสอบคุณภาพของคำถาม |
-| **Deep Research** | แยกหัวข้อออกเป็นประเด็นย่อย ส่งเอเจนต์ค้นคว้าแบบขนานจาก RAG, เว็บ และงานวิชาการ แล้วสรุปเป็นรายงานที่มีอ้างอิง |
+| **Deep Research** | แยกหัวข้อออกเป็นประเด็นย่อ�?ส่งเอเจนต์ค้นคว้าแบบขนานจา�?RAG, เว็�?และงานวิชากา�?แล้วสรุปเป็นรายงานที่มีอ้างอิ�?|
 | **Math Animator** | เปลี่ยนแนวคิดคณิตศาสตร์ให้เป็นภาพเคลื่อนไหวและ storyboard ด้วย Manim |
-| **Visualize** | สร้าง SVG, Chart.js, Mermaid หรือหน้า HTML แบบรวมไฟล์เดียวจากคำอธิบายภาษาธรรมดา |
+| **Visualize** | สร้า�?SVG, Chart.js, Mermaid หรือหน้า HTML แบบรวมไฟล์เดียวจากคำอธิบายภาษาธรรมด�?|
 
-เครื่องมือ **แยกอิสระจาก workflow** — ในทุกโหมด คุณเลือกได้ว่าจะเปิดเครื่องมือตัวไหน ใช้กี่ตัว หรือจะไม่ใช้เลย Workflow จัดการเรื่องการให้เหตุผล ส่วนเครื่องมือเป็นของคุณที่จะประกอบเข้าด้วยกัน
+เครื่องมื�?**แยกอิสระจา�?workflow** �?ในทุกโหม�?คุณเลือกได้ว่าจะเปิดเครื่องมือตัวไห�?ใช้กี่ตั�?หรือจะไม่ใช้เลย Workflow จัดการเรื่องการให้เหตุผ�?ส่วนเครื่องมือเป็นของคุณที่จะประกอบเข้าด้วยกัน
 
-> เริ่มจากถามคำถามง่าย ๆ ยกระดับเป็น Deep Solve เมื่อยากขึ้น แสดงภาพความคิด สร้างแบบทดสอบเพื่อตรวจสอบตัวเอง จากนั้นเปิด Deep Research เพื่อลงลึก — ทั้งหมดในเธรดเดียว
+> เริ่มจากถามคำถามง่า�?�?ยกระดับเป็�?Deep Solve เมื่อยากขึ้�?แสดงภาพความคิด สร้างแบบทดสอบเพื่อตรวจสอบตัวเอง จากนั้นเปิ�?Deep Research เพื่อลงลึ�?�?ทั้งหมดในเธรดเดียว
 
-### ✍️ Co-Writer — พื้นที่เขียนหลายเอกสารกับ AI
+### ✍️ Co-Writer �?พื้นที่เขียนหลายเอกสารกับ AI
 
 <div align="center">
 <img src="../../assets/figs/dt-cowriter.png" alt="Co-Writer" width="800">
 </div>
 
-สร้างและจัดการหลายเอกสาร แต่ละไฟล์ถูกเก็บถาวร — ไม่ใช่แค่ฉบับร่างครั้งเดียว: Markdown เต็มรูปแบบที่ AI เป็นผู้ร่วมเขียนระดับแรก เลือกข้อความแล้วสั่ง **Rewrite**, **Expand** หรือ **Shorten** ดึงบริบทจาก knowledge base หรือเว็บ undo/redo เต็มรูปแบบ บันทึกลง notebook ได้
-
-### 📖 Book Engine — หนังสือมีชีวิตแบบโต้ตอบ
-
+สร้างและจัดการหลายเอกสา�?แต่ละไฟล์ถูกเก็บถาว�?�?ไม่ใช่แค่ฉบับร่างครั้งเดียว: Markdown เต็มรูปแบบที่ AI เป็นผู้ร่วมเขียนระดับแรก เลือกข้อความแล้วสั่�?**Rewrite**, **Expand** หรือ **Shorten** ดึงบริบทจา�?knowledge base หรือเว็�?undo/redo เต็มรูปแบ�?บันทึกลง notebook ได�?
+### 📖 Book Engine �?หนังสือมีชีวิตแบบโต้ตอ�?
 <div align="center">
-<img src="../../assets/figs/dt-book-0.png" alt="ห้องสมุด" width="270"><img src="../../assets/figs/dt-book-1.png" alt="ตัวอ่าน" width="270"><img src="../../assets/figs/dt-book-2.png" alt="แอนิเมชัน" width="270">
+<img src="../../assets/figs/dt-book-0.png" alt="ห้องสมุด" width="270"><img src="../../assets/figs/dt-book-1.png" alt="ตัวอ่า�? width="270"><img src="../../assets/figs/dt-book-2.png" alt="แอนิเมชัน" width="270">
 </div>
 
-ระบุหัวข้อชี้ไปที่ knowledge base — ได้หนังสือที่มีโครงสร้างและโต้ตอบได้ ไม่ใช่ไฟล์ส่งออกคงที่ แต่เป็นเอกสารมีชีวิตสำหรับอ่าน ทดสอบตัวเอง และพูดคุยในบริบท
+ระบุหัวข้อชี้ไปที่ knowledge base �?ได้หนังสือที่มีโครงสร้างและโต้ตอบได้ ไม่ใช่ไฟล์ส่งออกคงที�?แต่เป็นเอกสารมีชีวิตสำหรับอ่าน ทดสอบตัวเอง และพูดคุยในบริบท
 
-เบื้องหลังเป็นไปป์ไลน์หลายเอเจนต์: เสนอโครงร่าง ดึงแหล่งอ้างอิง รวมต้นไม้บท วางแผนหน้า และคอมไพล์บล็อก คุณยังคุมได้: ตรวจโครงร่าง จัดเรียบบท แชตข้างหน้าใดก็ได้
+เบื้องหลังเป็นไปป์ไลน์หลายเอเจนต์: เสนอโครงร่า�?ดึงแหล่งอ้างอิ�?รวมต้นไม้บ�?วางแผนหน้า และคอมไพล์บล็อ�?คุณยังคุมได้: ตรวจโครงร่าง จัดเรียบบท แชตข้างหน้าใดก็ได้
 
-13 ประเภทบล็อก — ข้อความ callout แบบทดสอบ แฟลชการ์ด โค้ด รูป ดำดิ่งลึก แอนิเมชัน แบบโต้ตอบ ไทม์ไลน์ กราฟแนวคิด ส่วน โน้ตผู้ใช้ — แต่ละแบบมีคอมโพเนนต์โต้ตอบ ไทม์ไลน์ความคืบหน้าแบบเรียลไทม์
+13 ประเภทบล็อ�?�?ข้อควา�?callout แบบทดสอบ แฟลชการ์�?โค้ด รู�?ดำดิ่งลึ�?แอนิเมชัน แบบโต้ตอ�?ไทม์ไลน์ กราฟแนวคิด ส่วน โน้ตผู้ใช้ �?แต่ละแบบมีคอมโพเนนต์โต้ตอบ ไทม์ไลน์ความคืบหน้าแบบเรียลไทม์
 
-### 📚 การจัดการความรู้ — โครงสร้างพื้นฐานการเรียนของคุณ
+### 📚 การจัดการความรู้ �?โครงสร้างพื้นฐานการเรียนของคุณ
 
 <div align="center">
 <img src="../../assets/figs/dt-knowledge.png" alt="การจัดการความรู้" width="800">
 </div>
 
-คอลเลกชันเอกสาร โน้ต และบุคลิกการสอน
+คอลเลกชันเอกสา�?โน้ต และบุคลิกการสอ�?
+- **Knowledge Bases** �?อัปโหล�?PDF, TXT หรือ Markdown เพิ่มทีละไฟล์
+- **Notebooks** �?บันทึกจา�?Chat, Co-Writer, Book หรือ Deep Research จัดหมวดและสี
+- **Question Bank** �?ทบทวนคำถามที่สร้างแล้ว บุ๊กมาร์กและ @ ในแชตเพื่อวิเคราะห์ผลในอดีต
+- **Skills** �?สร้างบุคลิกการสอนด้ว�?`SKILL.md`: ชื่อ คำอธิบาย ทริกเกอร์ (ถ้าม�? แล�?Markdown ที่ฉีดเข้�?system prompt เมื่อเปิดใช้
 
-- **Knowledge Bases** — อัปโหลด PDF, TXT หรือ Markdown เพิ่มทีละไฟล์
-- **Notebooks** — บันทึกจาก Chat, Co-Writer, Book หรือ Deep Research จัดหมวดและสี
-- **Question Bank** — ทบทวนคำถามที่สร้างแล้ว บุ๊กมาร์กและ @ ในแชตเพื่อวิเคราะห์ผลในอดีต
-- **Skills** — สร้างบุคลิกการสอนด้วย `SKILL.md`: ชื่อ คำอธิบาย ทริกเกอร์ (ถ้ามี) และ Markdown ที่ฉีดเข้า system prompt เมื่อเปิดใช้
-
-Knowledge base ของคุณไม่ใช่แค่ที่เก็บ — มันมีส่วนร่วมอย่างแข็งขันในทุกการสนทนา ทุกเซสชันวิจัย และทุกเส้นทางการเรียนรู้
-
-### 🧠 Memory — Skat เรียนรู้ไปพร้อมกับคุณ
+Knowledge base ของคุณไม่ใช่แค่ที่เก็�?�?มันมีส่วนร่วมอย่างแข็งขันในทุกการสนทนา ทุกเซสชันวิจัย และทุกเส้นทางการเรียนรู�?
+### 🧠 Memory �?Skat เรียนรู้ไปพร้อมกับคุณ
 
 <div align="center">
 <img src="../../assets/figs/dt-memory.png" alt="Memory" width="800">
 </div>
 
-Skat มี memory แบบถาวรที่เติบโตอยู่ตลอดเวลาผ่าน 2 มิติ:
+Skat มี memory แบบถาวรที่เติบโตอยู่ตลอดเวลาผ่า�?2 มิติ:
 
-- **Summary** — สรุปว่าคุณเรียนอะไรไปแล้ว สำรวจประเด็นใดบ้าง และความเข้าใจพัฒนาอย่างไร
-- **Profile** — โปรไฟล์ผู้เรียน เช่น ระดับความรู้ เป้าหมาย สไตล์การสื่อสาร และความชอบ — ปรับปรุงอัตโนมัติผ่านทุกการโต้ตอบ
-
-Memory นี้ถูกใช้ร่วมกันข้ามทุกฟีเจอร์และทุก TutorBot ยิ่งคุณใช้ Skat มากเท่าไร มันก็ยิ่งตอบได้เฉพาะตัวและมีประสิทธิภาพมากขึ้น
+- **Summary** �?สรุปว่าคุณเรียนอะไรไปแล้ว สำรวจประเด็นใดบ้า�?และความเข้าใจพัฒนาอย่างไ�?- **Profile** �?โปรไฟล์ผู้เรียน เช่�?ระดับความรู้ เป้าหมา�?สไตล์การสื่อสา�?และความชอบ �?ปรับปรุงอัตโนมัติผ่านทุกการโต้ตอ�?
+Memory นี้ถูกใช้ร่วมกันข้ามทุกฟีเจอร์และทุก TutorBot ยิ่งคุณใช้ Skat มากเท่าไ�?มันก็ยิ่งตอบได้เฉพาะตัวและมีประสิทธิภาพมากขึ้น
 
 ---
 
-### 🦞 TutorBot — ติวเตอร์ AI แบบถาวรและอัตโนมัติ
-
+### 🦞 TutorBot �?ติวเตอร์ AI แบบถาวรและอัตโนมัต�?
 <div align="center">
-<img src="../../assets/figs/tutorbot-architecture.png" alt="สถาปัตยกรรม TutorBot" width="800">
+<img src="../../assets/figs/tutorbot-architecture.png" alt="สถาปัตยกรร�?TutorBot" width="800">
 </div>
 
-TutorBot ไม่ใช่ chatbot ธรรมดา แต่เป็น **เอเจนต์แบบถาวร หลายอินสแตนซ์** ที่ทำงานบน [nanobot](https://github.com/ldcr6/nanobot) โดยแต่ละ TutorBot รัน agent loop เป็นของตัวเองพร้อม workspace, memory และบุคลิกแยกจากกัน คุณสามารถสร้างติวเตอร์คณิตศาสตร์แบบโสเครติส, โค้ชการเขียนที่ใจเย็น หรือผู้ช่วยวิจัยที่เข้มงวดได้พร้อมกันหลายตัว แต่ละตัวเติบโตไปพร้อมกับคุณ
+TutorBot ไม่ใช่ chatbot ธรรมดา แต่เป็�?**เอเจนต์แบบถาว�?หลายอินสแตนซ�?* ที่ทำงานบน [nanobot](https://github.com/ldcr6/nanobot) โดยแต่ละ TutorBot รั�?agent loop เป็นของตัวเองพร้อ�?workspace, memory และบุคลิกแยกจากกัน คุณสามารถสร้างติวเตอร์คณิตศาสตร์แบบโสเครติ�? โค้ชการเขียนที่ใจเย็�?หรือผู้ช่วยวิจัยที่เข้มงวดได้พร้อมกันหลายตัว แต่ละตัวเติบโตไปพร้อมกับคุณ
 
 <div align="center">
 <img src="../../assets/figs/tb.png" alt="TutorBot" width="800">
 </div>
 
-- **Soul Templates** — กำหนดบุคลิก โทนการสอน และปรัชญาการสอนผ่านไฟล์ Soul ที่แก้ไขได้ เลือกจาก archetype ในตัว (โสเครติส, ให้กำลังใจ, เข้มงวด) หรือออกแบบเอง — soul กำหนดทุกการตอบ
-- **Independent Workspace** — แต่ละบอตมี directory ของตัวเองพร้อม memory, sessions, skills และ config แยกจากกัน — แยกตัวเต็มที่แต่ยังเข้าถึงชั้นความรู้ร่วมของ Skat ได้
-- **Proactive Heartbeat** — บอตไม่ใช่แค่ตอบ — มันริเริ่มเอง ระบบ Heartbeat ในตัวเปิดให้เช็กอินการเรียนซ้ำ เตือนทบทวน และจัดตารางงาน ติวเตอร์ของคุณมาหาแม้คุณไม่เริ่ม
-- **Full Tool Access** — ทุกบอตเข้าถึงเครื่องมือครบชุดของ Skat: RAG retrieval, code execution, web search, academic paper search, deep reasoning และ brainstorming
-- **Skill Learning** — สอนบอตความสามารถใหม่โดยเพิ่มไฟล์ skill ลงใน workspace ของมัน เมื่อความต้องการของคุณเปลี่ยน ความสามารถของติวเตอร์ก็เปลี่ยนตาม
-- **Multi-Channel Presence** — เชื่อมต่อกับ Telegram, Discord, Slack, Feishu, WeChat Work, DingTalk, Email และช่องทางอื่น ๆ ติวเตอร์ไปหาคุณไม่ว่าคุณจะอยู่ที่ไหน
-- **Team & Sub-Agents** — สร้าง sub-agent ทำงานเบื้องหลังหรือจัด multi-agent team ภายในบอตเดียวสำหรับงานซับซ้อนและใช้เวลานาน
+- **Soul Templates** �?กำหนดบุคลิ�?โทนการสอ�?และปรัชญาการสอนผ่านไฟล�?Soul ที่แก้ไขได�?เลือกจา�?archetype ในตั�?(โสเครติ�? ให้กำลังใจ, เข้มงวด) หรือออกแบบเอง �?soul กำหนดทุกการตอบ
+- **Independent Workspace** �?แต่ละบอตมี directory ของตัวเองพร้อ�?memory, sessions, skills แล�?config แยกจากกั�?�?แยกตัวเต็มที่แต่ยังเข้าถึงชั้นความรู้ร่วมของ Skat ได�?- **Proactive Heartbeat** �?บอตไม่ใช่แค่ตอ�?�?มันริเริ่มเอง ระบบ Heartbeat ในตัวเปิดให้เช็กอินการเรียนซ้�?เตือนทบทว�?และจัดตารางงาน ติวเตอร์ของคุณมาหาแม้คุณไม่เริ่ม
+- **Full Tool Access** �?ทุกบอตเข้าถึงเครื่องมือครบชุดของ Skat: RAG retrieval, code execution, web search, academic paper search, deep reasoning แล�?brainstorming
+- **Skill Learning** �?สอนบอตความสามารถใหม่โดยเพิ่มไฟล์ skill ลงใน workspace ของมัน เมื่อความต้องการของคุณเปลี่ยน ความสามารถของติวเตอร์ก็เปลี่ยนตา�?- **Multi-Channel Presence** �?เชื่อมต่อกั�?Telegram, Discord, Slack, Feishu, WeChat Work, DingTalk, Email และช่องทางอื่น �?ติวเตอร์ไปหาคุณไม่ว่าคุณจะอยู่ที่ไหน
+- **Team & Sub-Agents** �?สร้า�?sub-agent ทำงานเบื้องหลังหรือจัด multi-agent team ภายในบอตเดียวสำหรับงานซับซ้อนและใช้เวลานาน
 
 ```bash
 skat bot create math-tutor --persona "Socratic math teacher who uses probing questions"
@@ -539,64 +516,58 @@ skat bot list                  # ดูติวเตอร์ทั้งห�
 
 ---
 
-### ⌨️ Skat CLI — อินเทอร์เฟซแบบ Agent-Native
+### ⌨️ Skat CLI �?อินเทอร์เฟซแบ�?Agent-Native
 
 <div align="center">
-<img src="../../assets/figs/cli-architecture.png" alt="สถาปัตยกรรม Skat CLI" width="800">
+<img src="../../assets/figs/cli-architecture.png" alt="สถาปัตยกรร�?Skat CLI" width="800">
 </div>
 
-Skat รองรับ CLI อย่างเต็มรูปแบบ ทุก capability, knowledge base, session, memory และ TutorBot อยู่ห่างแค่คำสั่งเดียว — ไม่ต้องเปิดเบราว์เซอร์ CLI ให้บริการทั้งมนุษย์ (แสดงผลสวยงามในเทอร์มินัล) และ AI agent (ส่งออกเป็น JSON ที่มีโครงสร้าง)
+Skat รองรับ CLI อย่างเต็มรูปแบ�?ทุ�?capability, knowledge base, session, memory แล�?TutorBot อยู่ห่างแค่คำสั่งเดียว �?ไม่ต้องเปิดเบราว์เซอร์ CLI ให้บริการทั้งมนุษย�?(แสดงผลสวยงามในเทอร์มินั�? แล�?AI agent (ส่งออกเป็�?JSON ที่มีโครงสร้าง)
 
-มอบ [`SKILL.md`](../../SKILL.md) ที่ root ของโปรเจกต์ให้ agent ที่ใช้เครื่องมือ ([nanobot](https://github.com/ldcr6/nanobot) หรือ LLM ใดก็ตามที่มี tool access) แล้วมันจะตั้งค่าและใช้งาน Skat ได้เอง
+มอ�?[`SKILL.md`](../../SKILL.md) ที�?root ของโปรเจกต์ให�?agent ที่ใช้เครื่องมื�?([nanobot](https://github.com/ldcr6/nanobot) หรือ LLM ใดก็ตามที่มี tool access) แล้วมันจะตั้งค่าและใช้งา�?Skat ได้เอง
 
-**One-shot execution** — เรียกใช้ capability ใดก็ได้จากเทอร์มินัล:
+**One-shot execution** �?เรียกใช�?capability ใดก็ได้จากเทอร์มินั�?
 
 ```bash
 skat run chat "Explain the Fourier transform" -t rag --kb textbook
-skat run deep_solve "Prove that √2 is irrational" -t reason
+skat run deep_solve "Prove that �? is irrational" -t reason
 skat run deep_question "Linear algebra" --config num_questions=5
 skat run deep_research "Attention mechanisms in transformers"
 skat run visualize "Draw the architecture of a transformer"
 ```
 
-**Interactive REPL** — เซสชันแชตแบบถาวรพร้อมสลับโหมดขณะใช้งาน:
+**Interactive REPL** �?เซสชันแชตแบบถาวรพร้อมสลับโหมดขณะใช้งา�?
 
 ```bash
 skat chat --capability deep_solve --kb my-kb
-# ภายใน REPL: /cap, /tool, /kb, /history, /notebook, /config เพื่อสลับขณะใช้งาน
-```
+# ภายใ�?REPL: /cap, /tool, /kb, /history, /notebook, /config เพื่อสลับขณะใช้งา�?```
 
-**Knowledge base lifecycle** — สร้าง ค้นหา และจัดการคลัง RAG-ready ทั้งหมดจากเทอร์มินัล:
+**Knowledge base lifecycle** �?สร้า�?ค้นห�?และจัดการคลั�?RAG-ready ทั้งหมดจากเทอร์มินั�?
 
 ```bash
-skat kb create my-kb --doc textbook.pdf       # สร้างจากเอกสาร
-skat kb add my-kb --docs-dir ./papers/         # เพิ่มโฟลเดอร์เอกสาร
-skat kb search my-kb "gradient descent"        # ค้นหาโดยตรง
-skat kb set-default my-kb                      # ตั้งเป็น KB เริ่มต้น
-```
+skat kb create my-kb --doc textbook.pdf       # สร้างจากเอกสา�?skat kb add my-kb --docs-dir ./papers/         # เพิ่มโฟลเดอร์เอกสา�?skat kb search my-kb "gradient descent"        # ค้นหาโดยตร�?skat kb set-default my-kb                      # ตั้งเป็�?KB เริ่มต้�?```
 
-**Dual output mode** — แสดงผลสวยงามสำหรับมนุษย์, JSON สำหรับ pipeline:
+**Dual output mode** �?แสดงผลสวยงามสำหรับมนุษย์, JSON สำหรับ pipeline:
 
 ```bash
 skat run chat "Summarize chapter 3" -f rich    # แสดงผลสี สวยงาม
-skat run chat "Summarize chapter 3" -f json    # JSON events แบบ line-delimited
+skat run chat "Summarize chapter 3" -f json    # JSON events แบ�?line-delimited
 ```
 
-**Session continuity** — กลับมาทำต่อจากจุดที่ค้างไว้:
+**Session continuity** �?กลับมาทำต่อจากจุดที่ค้างไว�?
 
 ```bash
-skat session list                              # แสดงรายการเซสชัน
-skat session open <id>                         # กลับมาทำต่อใน REPL
+skat session list                              # แสดงรายการเซสชั�?skat session open <id>                         # กลับมาทำต่อใ�?REPL
 ```
 
 <details>
-<summary><b>ตารางอ้างอิงคำสั่ง CLI ทั้งหมด</b></summary>
+<summary><b>ตารางอ้างอิงคำสั่ง CLI ทั้งหม�?/b></summary>
 
 **คำสั่งหลัก**
 
 | คำสั่ง | คำอธิบาย |
 |:---|:---|
-| `skat run <capability> <message>` | เรียกใช้ capability แบบ single turn (`chat`, `deep_solve`, `deep_question`, `deep_research`, `math_animator`, `visualize`) |
+| `skat run <capability> <message>` | เรียกใช�?capability แบ�?single turn (`chat`, `deep_solve`, `deep_question`, `deep_research`, `math_animator`, `visualize`) |
 | `skat chat` | Interactive REPL พร้อมตัวเลือก `--capability`, `--tool`, `--kb`, `--language` |
 | `skat serve` | เริ่ม Skat API server |
 
@@ -604,21 +575,21 @@ skat session open <id>                         # กลับมาทำต่�
 
 | คำสั่ง | คำอธิบาย |
 |:---|:---|
-| `skat bot list` | แสดงรายการ TutorBot ทั้งหมด |
-| `skat bot create <id>` | สร้างและเริ่มบอตใหม่ (`--name`, `--persona`, `--model`) |
-| `skat bot start <id>` | เริ่มบอต |
-| `skat bot stop <id>` | หยุดบอต |
+| `skat bot list` | แสดงรายการ TutorBot ทั้งหม�?|
+| `skat bot create <id>` | สร้างและเริ่มบอตใหม�?(`--name`, `--persona`, `--model`) |
+| `skat bot start <id>` | เริ่มบอ�?|
+| `skat bot stop <id>` | หยุดบอ�?|
 
 **`skat kb`**
 
 | คำสั่ง | คำอธิบาย |
 |:---|:---|
-| `skat kb list` | แสดงรายการ knowledge base ทั้งหมด |
+| `skat kb list` | แสดงรายการ knowledge base ทั้งหม�?|
 | `skat kb info <name>` | แสดงรายละเอียด knowledge base |
-| `skat kb create <name>` | สร้างจากเอกสาร (`--doc`, `--docs-dir`) |
-| `skat kb add <name>` | เพิ่มเอกสารทีละไฟล์ |
-| `skat kb search <name> <query>` | ค้นหา knowledge base |
-| `skat kb set-default <name>` | ตั้งเป็น KB เริ่มต้น |
+| `skat kb create <name>` | สร้างจากเอกสา�?(`--doc`, `--docs-dir`) |
+| `skat kb add <name>` | เพิ่มเอกสารทีละไฟล�?|
+| `skat kb search <name> <query>` | ค้นห�?knowledge base |
+| `skat kb set-default <name>` | ตั้งเป็�?KB เริ่มต้�?|
 | `skat kb delete <name>` | ลบ knowledge base (`--force`) |
 
 **`skat memory`**
@@ -632,20 +603,20 @@ skat session open <id>                         # กลับมาทำต่�
 
 | คำสั่ง | คำอธิบาย |
 |:---|:---|
-| `skat session list` | แสดงรายการเซสชัน (`--limit`) |
-| `skat session show <id>` | ดูข้อความในเซสชัน |
-| `skat session open <id>` | กลับมาทำต่อใน REPL |
-| `skat session rename <id>` | เปลี่ยนชื่อเซสชัน (`--title`) |
-| `skat session delete <id>` | ลบเซสชัน |
+| `skat session list` | แสดงรายการเซสชั�?(`--limit`) |
+| `skat session show <id>` | ดูข้อความในเซสชั�?|
+| `skat session open <id>` | กลับมาทำต่อใ�?REPL |
+| `skat session rename <id>` | เปลี่ยนชื่อเซสชั�?(`--title`) |
+| `skat session delete <id>` | ลบเซสชั�?|
 
 **`skat notebook`**
 
 | คำสั่ง | คำอธิบาย |
 |:---|:---|
 | `skat notebook list` | แสดงรายการ notebook |
-| `skat notebook create <name>` | สร้าง notebook (`--description`) |
+| `skat notebook create <name>` | สร้า�?notebook (`--description`) |
 | `skat notebook show <id>` | ดูบันทึกใน notebook |
-| `skat notebook add-md <id> <path>` | นำเข้า markdown เป็นบันทึก |
+| `skat notebook add-md <id> <path>` | นำเข้�?markdown เป็นบันทึ�?|
 | `skat notebook replace-md <id> <rec> <path>` | เปลี่ยนบันทึก markdown |
 | `skat notebook remove-record <id> <rec>` | ลบบันทึก |
 
@@ -654,79 +625,76 @@ skat session open <id>                         # กลับมาทำต่�
 | คำสั่ง | คำอธิบาย |
 |:---|:---|
 | `skat book list` | แสดงรายการหนังสือทั้งหมดใน workspace |
-| `skat book health <book_id>` | ตรวจ KB drift และสุขภาพของหนังสือ |
-| `skat book refresh-fingerprints <book_id>` | รีเฟรช fingerprint ของ KB และล้างหน้าที่ล้าสมัย |
+| `skat book health <book_id>` | ตรวจ KB drift และสุขภาพของหนังสื�?|
+| `skat book refresh-fingerprints <book_id>` | รีเฟร�?fingerprint ขอ�?KB และล้างหน้าที่ล้าสมั�?|
 
 **`skat config` / `plugin` / `provider`**
 
 | คำสั่ง | คำอธิบาย |
 |:---|:---|
 | `skat config show` | แสดงสรุป configuration ปัจจุบัน |
-| `skat plugin list` | แสดงรายการ tools และ capabilities ที่ลงทะเบียน |
+| `skat plugin list` | แสดงรายการ tools แล�?capabilities ที่ลงทะเบียน |
 | `skat plugin info <name>` | แสดงรายละเอียด tool หรือ capability |
-| `skat provider login <provider>` | ยืนยันตัวตนกับผู้ให้บริการ (OAuth กับ `openai-codex`; `github-copilot` ตรวจเซสชัน Copilot ที่มีอยู่) |
+| `skat provider login <provider>` | ยืนยันตัวตนกับผู้ให้บริการ (OAuth กั�?`openai-codex`; `github-copilot` ตรวจเซสชั�?Copilot ที่มีอยู�? |
 
 </details>
 
 ---
 
 <a id="multi-user"></a>
-### 👥 มัลติยูเซอร์ — การ deploy ร่วมกันพร้อม workspace แยกต่อผู้ใช้
+### 👥 มัลติยูเซอร์ �?กา�?deploy ร่วมกันพร้อม workspace แยกต่อผู้ใช้
 
 <div align="center">
 <img src="../../assets/figs/dt-multi-user.png" alt="มัลติยูเซอร์" width="800">
 </div>
 
-เปิดใช้การยืนยันตัวตน และ Skat จะกลายเป็น deployment แบบ multi-tenant พร้อม **workspace แยกต่อผู้ใช้** และ **ทรัพยากรที่ผู้ดูแลจัดการ** ผู้ที่ลงทะเบียนคนแรกจะเป็นผู้ดูแล บัญชีถัดไปสร้างโดยผู้ดูแล (แบบ invite-only) แต่ละคนได้รับประวัติแชต/หน่วยความจำ/สมุดบันทึก/ฐานความรู้ของตนเอง
+เปิดใช้การยืนยันตัวตน แล�?Skat จะกลายเป็�?deployment แบ�?multi-tenant พร้อ�?**workspace แยกต่อผู้ใช้** แล�?**ทรัพยากรที่ผู้ดูแลจัดการ** ผู้ที่ลงทะเบียนคนแรกจะเป็นผู้ดูแล บัญชีถัดไปสร้างโดยผู้ดูแ�?(แบ�?invite-only) แต่ละคนได้รับประวัติแช�?หน่วยความจ�?สมุดบันทึก/ฐานความรู้ของตนเอง
 
-**เริ่มต้นด่วน (5 ขั้นตอน):**
+**เริ่มต้นด่ว�?(5 ขั้นตอ�?:**
 
 ```bash
-# 1. เปิดใช้การยืนยันตัวตนใน data/user/settings/*.json ที่ root ของโปรเจกต์
+# 1. เปิดใช้การยืนยันตัวตนใน data/user/settings/*.json ที�?root ของโปรเจกต์
 # Set auth.json enabled=true
 # JWT secret is stored in multi-user/_system/auth/auth_secret
 
 # 2. รีสตาร์ท web stack
 python scripts/start_web.py
 
-# 3. เปิด http://localhost:3782/register และสร้างบัญชีแรก
+# 3. เปิ�?http://localhost:3782/register และสร้างบัญชีแรก
 #    การลงทะเบียนครั้งแรกเป็นครั้งเดียวที่เปิดสาธารณะ ผู้ใช้นั้น
-#    จะเป็นผู้ดูแล และ /register จะถูกปิดอัตโนมัติ
+#    จะเป็นผู้ดูแล แล�?/register จะถูกปิดอัตโนมัต�?
+# 4. ในฐานะผู้ดูแ�?ไปที�?/admin/users �?"เพิ่มผู้ใช้"
 
-# 4. ในฐานะผู้ดูแล ไปที่ /admin/users → "เพิ่มผู้ใช้"
-
-# 5. สำหรับแต่ละผู้ใช้ คลิกไอคอนสไลเดอร์ → กำหนด LLM profiles,
-#    knowledge bases, และ skills → บันทึก
+# 5. สำหรับแต่ละผู้ใช�?คลิกไอคอนสไลเดอร์ �?กำหน�?LLM profiles,
+#    knowledge bases, แล�?skills �?บันทึก
 ```
 
-**สิ่งที่ผู้ดูแลเห็น:**
+**สิ่งที่ผู้ดูแลเห็�?**
 
-- **หน้า Settings ครบ** ที่ `/settings` — LLM/embedding/search, API keys, model catalog
-- **จัดการผู้ใช้** ที่ `/admin/users` — สร้าง เลื่อนตำแหน่ง ลดตำแหน่ง ลบบัญชี
-- **Grant editor** — เลือก model profiles, KBs, skills สำหรับผู้ใช้ที่ไม่ใช่ผู้ดูแล; grants มีแค่ **logical IDs** ไม่มี API key ข้ามขอบเขต
-- **Audit trail** — ทุกการเปลี่ยนแปลง grant บันทึกใน `multi-user/_system/audit/usage.jsonl`
+- **หน้า Settings คร�?* ที�?`/settings` �?LLM/embedding/search, API keys, model catalog
+- **จัดการผู้ใช้** ที�?`/admin/users` �?สร้า�?เลื่อนตำแหน่ง ลดตำแหน่�?ลบบัญช�?- **Grant editor** �?เลือก model profiles, KBs, skills สำหรับผู้ใช้ที่ไม่ใช่ผู้ดูแล; grants มีแค�?**logical IDs** ไม่ม�?API key ข้ามขอบเขต
+- **Audit trail** �?ทุกการเปลี่ยนแปลง grant บันทึกใน `multi-user/_system/audit/usage.jsonl`
 
-**สิ่งที่ผู้ใช้ทั่วไปได้รับ:**
+**สิ่งที่ผู้ใช้ทั่วไปได้รั�?**
 
-- **Workspace แยก** ใต้ `multi-user/<uid>/` — `chat_history.db`, หน่วยความจำ, สมุดบันทึก, KB ส่วนตัว
-- **สิทธิ์อ่านอย่างเดียว** สำหรับ KBs/skills ที่ผู้ดูแลกำหนด พร้อมป้าย "กำหนดโดยผู้ดูแล"
-- **หน้า Settings แบบจำกัด** — ธีม ภาษา และสรุป models ที่ได้รับ ไม่มี API keys
-- **LLM ที่กำหนด** — การสนทนาผ่าน model ที่ผู้ดูแลกำหนด; ไม่มี grant จะถูกปฏิเสธตั้งแต่ต้น
+- **Workspace แย�?* ใต�?`multi-user/<uid>/` �?`chat_history.db`, หน่วยความจ�? สมุดบันทึก, KB ส่วนตั�?- **สิทธิ์อ่านอย่างเดียว** สำหรับ KBs/skills ที่ผู้ดูแลกำหน�?พร้อมป้า�?"กำหนดโดยผู้ดูแ�?
+- **หน้า Settings แบบจำกัด** �?ธี�?ภาษา และสรุ�?models ที่ได้รั�?ไม่ม�?API keys
+- **LLM ที่กำหนด** �?การสนทนาผ่าน model ที่ผู้ดูแลกำหน�? ไม่ม�?grant จะถูกปฏิเสธตั้งแต่ต้น
 
-**โครงสร้าง workspace:**
+**โครงสร้า�?workspace:**
 
 ```
 multi-user/
 ├── _system/
-│   ├── auth/users.json
-│   ├── auth/auth_secret
-│   ├── grants/<uid>.json
-│   └── audit/usage.jsonl
+�?  ├── auth/users.json
+�?  ├── auth/auth_secret
+�?  ├── grants/<uid>.json
+�?  └── audit/usage.jsonl
 └── <uid>/
     ├── user/
-    │   ├── chat_history.db
-    │   ├── settings/interface.json
-    │   └── workspace/{chat,co-writer,book,...}
+    �?  ├── chat_history.db
+    �?  ├── settings/interface.json
+    �?  └── workspace/{chat,co-writer,book,...}
     ├── memory/{SUMMARY.md,PROFILE.md}
     └── knowledge_bases/...
 ```
@@ -735,22 +703,19 @@ multi-user/
 
 Runtime settings live in `data/user/settings/*.json`. For headless single-user bootstrap, set `username` and `password_hash` in `auth.json`; for multi-user registration, leave those blank and use the identity store.
 
-> ⚠️ **PocketBase mode (`integrations.pocketbase_url` ตั้งค่า) ใช้ได้กับผู้ใช้คนเดียวเท่านั้น** — ไม่มีฟิลด์ `role`, ไม่มีการกรองตาม `user_id` Multi-user: ปล่อย `integrations.pocketbase_url` ว่างไว้
-
-> ⚠️ **แนะนำ single process** การเลื่อนตำแหน่งผู้ดูแลคนแรกป้องกันด้วย `threading.Lock` หลาย workers: สร้างผู้ดูแลคนแรกแบบออฟไลน์
-
-## 🗺️ แผนงานในอนาคต
-
-| สถานะ | หมุดหมาย |
+> ⚠️ **PocketBase mode (`integrations.pocketbase_url` ตั้งค่�? ใช้ได้กับผู้ใช้คนเดียวเท่านั้�?* �?ไม่มีฟิลด์ `role`, ไม่มีการกรองตา�?`user_id` Multi-user: ปล่อ�?`integrations.pocketbase_url` ว่างไว�?
+> ⚠️ **แนะน�?single process** การเลื่อนตำแหน่งผู้ดูแลคนแรกป้องกันด้ว�?`threading.Lock` หลาย workers: สร้างผู้ดูแลคนแรกแบบออฟไลน�?
+## 🗺�?แผนงานในอนาค�?
+| สถาน�?| หมุดหมาย |
 |:---:|:---|
-| 🎯 | **Authentication & Login** — รองรับหน้าเข้าสู่ระบบแบบเลือกใช้สำหรับการ deploy สาธารณะและผู้ใช้หลายคน |
-| 🎯 | **Themes & Appearance** — ธีมและการปรับแต่งหน้าตา UI ที่หลากหลายขึ้น |
-| 🎯 | **Interaction Improvement** — ปรับปรุง icon และรายละเอียดการโต้ตอบ |
-| 🔜 | **Better Memories** — ยกระดับระบบจัดการ memory |
-| 🔜 | **LightRAG Integration** — รวม [LightRAG](https://github.com/ldcr6/LightRAG) เป็น knowledge base engine ขั้นสูง |
-| 🔜 | **Documentation Site** — เว็บไซต์เอกสารที่ครบถ้วนขึ้น ทั้งคู่มือ, API reference และ tutorial |
+| 🎯 | **Authentication & Login** �?รองรับหน้าเข้าสู่ระบบแบบเลือกใช้สำหรับการ deploy สาธารณะและผู้ใช้หลายคน |
+| 🎯 | **Themes & Appearance** �?ธีมและการปรับแต่งหน้าต�?UI ที่หลากหลายขึ้�?|
+| 🎯 | **Interaction Improvement** �?ปรับปรุง icon และรายละเอียดการโต้ตอ�?|
+| 🔜 | **Better Memories** �?ยกระดับระบบจัดกา�?memory |
+| 🔜 | **LightRAG Integration** �?รว�?[LightRAG](https://github.com/ldcr6/LightRAG) เป็�?knowledge base engine ขั้นสู�?|
+| 🔜 | **Documentation Site** �?เว็บไซต์เอกสารที่ครบถ้วนขึ้�?ทั้งคู่มือ, API reference แล�?tutorial |
 
-> หาก Skat มีประโยชน์สำหรับคุณ [ฝากกดดาว](https://github.com/ldcr6/Skat/stargazers) — มันช่วยให้เราพัฒนาต่อไปได้!
+> หา�?Skat มีประโยชน์สำหรับคุ�?[ฝากกดดาว](https://github.com/ldcr6/Skat/stargazers) �?มันช่วยให้เราพัฒนาต่อไปได�?
 
 ---
 
@@ -758,23 +723,22 @@ Runtime settings live in `data/user/settings/*.json`. For headless single-user b
 
 Skat สร้างขึ้นบนโครงการโอเพนซอร์สคุณภาพหลายตัว:
 
-| โครงการ | บทบาทใน Skat |
+| โครงกา�?| บทบาทใ�?Skat |
 |:---|:---|
 | [**nanobot**](https://github.com/ldcr6/nanobot) | เอนจินเอเจนต์น้ำหนักเบาที่ขับเคลื่อน TutorBot |
-| [**LlamaIndex**](https://github.com/run-llama/llama_index) | แกนหลักสำหรับ RAG pipeline และการทำดัชนีเอกสาร |
+| [**LlamaIndex**](https://github.com/run-llama/llama_index) | แกนหลักสำหรั�?RAG pipeline และการทำดัชนีเอกสา�?|
 | [**ManimCat**](https://github.com/Wing900/ManimCat) | ระบบสร้างแอนิเมชันคณิตศาสตร์สำหรับ Math Animator |
 
-**จาก ecosystem ของ ldcr6:**
+**จา�?ecosystem ขอ�?ldcr6:**
 
-| [⚡ LightRAG](https://github.com/ldcr6/LightRAG) | [🤖 AutoAgent](https://github.com/ldcr6/AutoAgent) | [🔬 AI-Researcher](https://github.com/ldcr6/AI-Researcher) | [🧬 nanobot](https://github.com/ldcr6/nanobot) |
+| [�?LightRAG](https://github.com/ldcr6/LightRAG) | [🤖 AutoAgent](https://github.com/ldcr6/AutoAgent) | [🔬 AI-Researcher](https://github.com/ldcr6/AI-Researcher) | [🧬 nanobot](https://github.com/ldcr6/nanobot) |
 |:---:|:---:|:---:|:---:|
 | Simple & Fast RAG | Zero-Code Agent Framework | Automated Research | Ultra-Lightweight AI Agent |
 
-## 🤝 การมีส่วนร่วม
-
+## 🤝 การมีส่วนร่ว�?
 <div align="center">
 
-เราหวังว่า Skat จะเป็นของขวัญแก่ชุมชน 🎁
+เราหวังว่�?Skat จะเป็นของขวัญแก่ชุมชน 🎁
 
 <a href="https://github.com/ldcr6/Skat/graphs/contributors">
   <img src="https://contrib.rocks/image?repo=ldcr6/Skat&max=999" alt="Contributors" />
@@ -782,9 +746,9 @@ Skat สร้างขึ้นบนโครงการโอเพนซอ
 
 </div>
 
-อ่าน [CONTRIBUTING.md](../../CONTRIBUTING.md) สำหรับคำแนะนำเกี่ยวกับการตั้งค่าสภาพแวดล้อมสำหรับนักพัฒนา มาตรฐานโค้ด และขั้นตอนการส่ง pull request
+อ่าน [CONTRIBUTING.md](../../CONTRIBUTING.md) สำหรับคำแนะนำเกี่ยวกับการตั้งค่าสภาพแวดล้อมสำหรับนักพัฒน�?มาตรฐานโค้�?และขั้นตอนการส่ง pull request
 
-## ⭐ ประวัติดาว
+## �?ประวัติดาว
 
 <div align="center">
 
@@ -812,11 +776,11 @@ Skat สร้างขึ้นบนโครงการโอเพนซอ
 
 **[Skat](https://github.com/ldcr6)**
 
-[⭐ กดดาว](https://github.com/ldcr6/Skat/stargazers) · [🐛 รายงานบั๊ก](https://github.com/ldcr6/Skat/issues) · [💬 Discussions](https://github.com/ldcr6/Skat/discussions)
+[�?กดดาว](https://github.com/ldcr6/Skat/stargazers) · [🐛 รายงานบั๊ก](https://github.com/ldcr6/Skat/issues) · [💬 Discussions](https://github.com/ldcr6/Skat/discussions)
 
 ---
 
-เผยแพร่ภายใต้สัญญาอนุญาต [Apache License 2.0](../../LICENSE)
+เผยแพร่ภายใต้สัญญาอนุญา�?[Apache License 2.0](../../LICENSE)
 
 <p>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=ldcr6.Skat&style=for-the-badge&color=00d4ff" alt="Views">

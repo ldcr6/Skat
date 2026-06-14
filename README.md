@@ -1,6 +1,6 @@
 <div align="center">
 
-<p align="center"><img src="assets/logo.png" alt="Skat logo" height="56" style="vertical-align: middle;">&nbsp;<img src="assets/banner.png" alt="Skat" height="48" style="vertical-align: middle;"></p>
+<p align="center"><img src="assets/banner.png" alt="Skat" height="56" style="vertical-align: middle;"></p>
 
 # Skat: Agent-Native Personalized Tutoring
 
