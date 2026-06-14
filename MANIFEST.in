@@ -1,0 +1,2 @@
+recursive-include skat_web *
+recursive-include skat_web/.next *
