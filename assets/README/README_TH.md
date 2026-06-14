@@ -5,14 +5,14 @@
 # Skat: ผู้ช่วยติวส่วนบุคคลแบบ Agent-Native
 
 
-[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/downloads/)
-[![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?style=flat-square&logo=next.js&logoColor=white)](https://nextjs.org/)
-[![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat-square)](../../LICENSE)
-[![GitHub release](https://img.shields.io/github/v/release/ldcr6/Skat?style=flat-square&color=brightgreen)](https://github.com/ldcr6/Skat/releases)
+[![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![Next.js 16](https://img.shields.io/badge/Next.js-16-000000?style=flat&logo=next.js&logoColor=white)](https://nextjs.org/)
+[![License](https://img.shields.io/badge/License-Apache_2.0-blue?style=flat)](../../LICENSE)
+[![GitHub release](https://img.shields.io/github/v/release/ldcr6/Skat?style=flat&color=brightgreen)](https://github.com/ldcr6/Skat/releases)
 
-[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/eRsjPgMU4t)
-[![Feishu](https://img.shields.io/badge/Feishu-Group-00D4AA?style=flat-square&logo=feishu&logoColor=white)](../../Communication.md)
-[![WeChat](https://img.shields.io/badge/WeChat-Group-07C160?style=flat-square&logo=wechat&logoColor=white)](https://github.com/ldcr6/Skat/issues/78)
+[![Discord](https://img.shields.io/badge/Discord-Community-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.gg/eRsjPgMU4t)
+[![Feishu](https://img.shields.io/badge/Feishu-Group-00D4AA?style=flat&logo=feishu&logoColor=white)](../../Communication.md)
+[![WeChat](https://img.shields.io/badge/WeChat-Group-07C160?style=flat&logo=wechat&logoColor=white)](https://github.com/ldcr6/Skat/issues/78)
 
 [คุณสมบัติเด่น](#-คุณสมบัติเด่�? · [เริ่มต้นใช้งาน](#-เริ่มต้นใช้งา�? · [สำรวจความสามารถ](#-สำรว�?skat) · [TutorBot](#-tutorbot--ติวเตอร์-ai-แบบถาวรและอัตโนมัต�? · [CLI](#%EF%B8%8F-skat-cli--อินเทอร์เฟซแบ�?agent-native) · [ชุมชน](#-ชุมชนและระบบนิเวศ)
 
